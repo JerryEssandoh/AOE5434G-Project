@@ -63,10 +63,10 @@ six = 6.0
 
 # -------- User sets inputs here  --------
 
-nmax = 101             # Maximum number of iterations
+nmax = 1001             # Maximum number of iterations
 iterout = 500            # Number of time steps between solution output
-imms = 1                  # Manufactured solution flag: = 1 for manuf. sol., = 0 otherwise
-isgs = 0                  # Symmetric Gauss-Seidel  flag: = 1 for SGS, = 0 for point Jacobi
+imms = 0                  # Manufactured solution flag: = 1 for manuf. sol., = 0 otherwise
+isgs = 1                  # Symmetric Gauss-Seidel  flag: = 1 for SGS, = 0 for point Jacobi
 # Restart flag: = 1 for restart (file 'restart.in', = 0 for initial run
 irstr = 0
 # Order of pressure gradient: 0 = 2nd, 1 = 3rd (not needed)
@@ -74,11 +74,10 @@ ipgorder = 0
 # variable to be used as the limiter sensor (= 0 for pressure)
 lim = 0
 residualOut = 10          # Number of timesteps between residual output
-
 cfl = 0.5               # CFL number used to determine time step
 Cx = 0.01               # Parameter for 4th order artificial viscosity in x
 Cy = 0.01               # Parameter for 4th order artificial viscosity in y
-toler = 1.e-10          # Tolerance for iterative residual convergence
+toler = 1.e-8         # Tolerance for iterative residual convergence
 rkappa = 0.1            # Time derivative preconditioning constant
 Re = 10.0              # Reynolds number = rho*Uinf*L/rmu
 # Initial pressure (N/m^2) -> from MMS value at cavity center
@@ -702,35 +701,21 @@ def Compute_Artificial_Viscosity():
     global u
     global artviscx, artviscy
 
-    # !************************************************************** */
-    p = u[:, :, 0]  # Pressure field
+    p = u[:, :, 0]
 
     for i in range(1, imax - 1):
-        # Centering the x-stencil where 2 neighbors exist on each side.
-        ic = i
-        if i == 1:
-            ic = two
-        elif i == imax - 2:
-            ic = imax - 3
+        ic = min(max(i, 2), imax - 3)
 
         for j in range(1, jmax - 1):
-            # Centering the y-stencil where 2 neighbors exist on each side.
-            jc = j
-            if j == 1:
-                jc = 2
-            elif j == jmax - 2:
-                jc = jmax - 3
+            jc = min(max(j, 2), jmax - 3)
 
-            # velocity at the node receiving the damping.
             u_vel = u[i, j, 1]
             v_vel = u[i, j, 2]
-            uvel2 = u_vel**2 + v_vel**2
-            beta2 = max(uvel2, rkappa * vel2ref)
+            beta2 = max(u_vel**2 + v_vel**2, rkappa * vel2ref)
 
-            lambda_x = 0.5 * (abs(u_vel) + math.sqrt(u_vel**2 + four * beta2))
-            lambda_y = 0.5 * (abs(v_vel) + math.sqrt(v_vel**2 + four * beta2))
+            lambda_x = 0.5 * (abs(u_vel) + math.sqrt(u_vel**2 + 4.0 * beta2))
+            lambda_y = 0.5 * (abs(v_vel) + math.sqrt(v_vel**2 + 4.0 * beta2))
 
-            # x derivative
             d4pdx4 = (
                 p[ic - 2, j]
                 - 4.0 * p[ic - 1, j]
@@ -739,7 +724,6 @@ def Compute_Artificial_Viscosity():
                 + p[ic + 2, j]
             ) / dx**4
 
-            # y derivative
             d4pdy4 = (
                 p[i, jc - 2]
                 - 4.0 * p[i, jc - 1]
@@ -750,9 +734,6 @@ def Compute_Artificial_Viscosity():
 
             artviscx[i, j] = -(lambda_x * Cx * dx**3 / beta2) * d4pdx4
             artviscy[i, j] = -(lambda_y * Cy * dy**3 / beta2) * d4pdy4
-    # !************************************************************** */
-
-# ************************************************************************
 
 
 def SGS_forward_sweep():
@@ -785,9 +766,9 @@ def SGS_forward_sweep():
 
     # Symmetric Gauss-Siedel: Forward Sweep
 
-    # !************************************************************** */
-    # !************ADD CODING HERE FOR INTRO CFD STUDENTS************ */
-    # !************************************************************** */
+    for i in range(1, imax - 1):
+        for j in range(1, jmax - 1):
+            SGS_update_node(i, j)
 
 
 # ************************************************************************
@@ -823,12 +804,52 @@ def SGS_backward_sweep():
 
     # Symmetric Gauss-Siedel: Backward Sweep
 
-    # !************************************************************** */
-    # !************ADD CODING HERE FOR INTRO CFD STUDENTS************ */
-    # !************************************************************** */
+    for i in range(imax - 2, 0, -1):
+        for j in range(jmax - 2, 0, -1):
+            SGS_update_node(i, j)
 
 # ************************************************************************
+def SGS_update_node(i, j):
+    # These are views of the current solution. Each node sees updates
+    # already made to its neighbors during this sweep.
+    p = u[:, :, 0]
+    ux = u[:, :, 1]
+    vy = u[:, :, 2]
 
+    uc = ux[i, j]
+    vc = vy[i, j]
+    beta2 = max(uc**2 + vc**2, rkappa * vel2ref)
+    nu = rmu / rho
+    step = 0.5 * dt[i, j]
+
+    dpdx = (p[i + 1, j] - p[i - 1, j]) / (2 * dx)
+    dpdy = (p[i, j + 1] - p[i, j - 1]) / (2 * dy)
+
+    dudx = (ux[i + 1, j] - ux[i - 1, j]) / (2 * dx)
+    dudy = (ux[i, j + 1] - ux[i, j - 1]) / (2 * dy)
+    dvdx = (vy[i + 1, j] - vy[i - 1, j]) / (2 * dx)
+    dvdy = (vy[i, j + 1] - vy[i, j - 1]) / (2 * dy)
+
+    lap_u = (
+        (ux[i + 1, j] - 2 * uc + ux[i - 1, j]) / dx**2
+        + (ux[i, j + 1] - 2 * uc + ux[i, j - 1]) / dy**2
+    )
+    lap_v = (
+        (vy[i + 1, j] - 2 * vc + vy[i - 1, j]) / dx**2
+        + (vy[i, j + 1] - 2 * vc + vy[i, j - 1]) / dy**2
+    )
+
+    damping = artviscx[i, j] + artviscy[i, j]
+    dp_dtau = beta2 * (s[i, j, 0] + damping - rho * (dudx + dvdy))
+    du_dtau = -uc * dudx - vc * dudy + (s[i, j, 1] - dpdx) / rho + nu * lap_u
+    dv_dtau = -uc * dvdx - vc * dvdy + (s[i, j, 2] - dpdy) / rho + nu * lap_v
+
+    # Compute all three rates above before updating this node in place.
+    p[i, j] += step * dp_dtau
+    ux[i, j] += step * du_dtau
+    vy[i, j] += step * dv_dtau
+
+# ************************************************************************
 
 def point_Jacobi():
 
