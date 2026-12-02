@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-27T23:36:52.365016+00:00",
+  "original_source": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\Solution Files\\cavity.template-to-students.py",
+  "original_sha256": "3282822af811af76e5ed0335fbe12c292df863dbbc728a32106badcb48bfbe21",
+  "iteration_cap": 30000,
+  "note": "Fresh MMS/SGS runs; existing parameters and convergence stopping rule retained.",
+  "cases": [
+    {
+      "grid": [
+        33,
+        33
+      ],
+      "launcher_pid": 26700,
+      "launcher_log": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\launcher_N33.log",
+      "command": [
+        "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-u",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\run_case.py",
+        "--solver",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\inputs\\33\\cavity.template-to-students.py",
+        "--output-root",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65",
+        "--until",
+        "30000"
+      ]
+    },
+    {
+      "grid": [
+        65,
+        65
+      ],
+      "launcher_pid": 44080,
+      "launcher_log": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\launcher_N65.log",
+      "command": [
+        "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-u",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\run_case.py",
+        "--solver",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\inputs\\65\\cavity.template-to-students.py",
+        "--output-root",
+        "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65",
+        "--until",
+        "30000"
+      ]
+    }
+  ]
+}

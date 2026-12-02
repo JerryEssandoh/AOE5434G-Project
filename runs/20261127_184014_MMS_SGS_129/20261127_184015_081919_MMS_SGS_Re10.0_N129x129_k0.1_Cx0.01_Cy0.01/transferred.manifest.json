@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-12-01T00:42:36.373071+00:00",
+  "label": "MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01",
+  "status": "running",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01\\cavity.template-to-students.py",
+  "source_sha256": "84382ad78156dd3f0ce7ade424d76bd2227dbdaa70244eccbe6f7af888365f5f",
+  "original_source_sha256": "f126834c8199a7ba0e18d5d47f8725007b7d1a09e225b5abefed57bb689e9b71",
+  "input_overrides": {
+    "irstr": 1,
+    "nmax": 50001
+  },
+  "restart": {
+    "path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01\\restart.out",
+    "iteration": 30000,
+    "sha256": "4efdb53b3c15e69169efd8686f35f84ef63db1864137d1df428b0c0251c64fca",
+    "normalization_references": [
+      145.21536139,
+      2793.68664115,
+      2896.50117401
+    ],
+    "note": "Mesh row count checked; checkpoint does not encode Reynolds number or method. Use matching source settings."
+  },
+  "source_settings": {
+    "imax": 129,
+    "jmax": 129,
+    "nmax": 50001,
+    "iterout": 500,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 1,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "8c35654f220f65fb511811a4a0bbbf710a05e0e4",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-01T00:42:36.398836+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "cavity.template-to-students.py"
+  ]
+}

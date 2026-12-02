@@ -34,8 +34,8 @@ global ummsArray  # Array of umms values (funtion umms evaluated at all nodes)
 
 
 # ************* Following are fixed parameters for array sizes **************
-imax = 33     # * Number of points in the x-direction (use odd numbers only)
-jmax = 33   # * Number of points in the y-direction (use odd numbers only)
+imax = 65     # * Number of points in the x-direction (use odd numbers only)
+jmax = 65   # * Number of points in the y-direction (use odd numbers only)
 neq = 3      # * Number of equation to be solved ( = 3: mass, x-mtm, y-mtm)
 
 # **********************************************
@@ -63,9 +63,9 @@ six = 6.0
 
 # -------- User sets inputs here  --------
 
-nmax = 1001             # Maximum number of iterations
+nmax = 30001             # Maximum number of iterations
 iterout = 500            # Number of time steps between solution output
-imms = 0                  # Manufactured solution flag: = 1 for manuf. sol., = 0 otherwise
+imms = 1                  # Manufactured solution flag: = 1 for manuf. sol., = 0 otherwise
 isgs = 1                  # Symmetric Gauss-Seidel  flag: = 1 for SGS, = 0 for point Jacobi
 # Restart flag: = 1 for restart (file 'restart.in', = 0 for initial run
 irstr = 0
@@ -215,36 +215,27 @@ def initial(ninit, rtime, resinit):
         # Initialize lid (top) to freestream velocity
         u[:, jmax-1, 1] = uinf*np.ones(imax)
 
-    elif irstr == 1:  # Restarting from previous run (file 'restart.in')
-        if path.exists("./restart.out") == False:  # Note: 'restart.out' must exist!
-            print('Error opening restart file. Stopping.\n')
-            return
-        # Remove any brackets from the data file
+    elif irstr == 1:  # Restarting from previous run (file 'restart.out')
+        # Parse in memory; do not rewrite the input checkpoint while reading it.
         with open("restart.out", 'r') as f:
-            text = f.read()
-            pattern = re.sub(r"[\([{})\]]", "", text)
-        with open("restart.out", 'w') as newout_file:
-            newout_file.write(pattern)
-
-        # Read data from file
-        with open("restart.out", 'r') as f:
-            lines_list = f.readlines()
-            # Need to known current iteration # and time value (first line)
-            ninit, rtime = [float(x) for x in lines_list[0].split()]
-            # Needs initial iterative residuals for scaling (second line)
-            resinit[0], resinit[1], resinit[2] = [
-                float(x) for x in lines_list[1].split()]
-            list = [[float(x) for x in line.split()]
-                    for line in lines_list[2:]]
-
-        array = np.array(list)
-        uproc = array[:, 2:5]
-        for j in np.arange(0, jmax-1, 1):
-            u[0:imax, j, 0] = uproc[j*imax:(j+1)*imax, 0]
-            u[0:imax, j, 1] = uproc[j*imax:(j+1)*imax, 1]
-            u[0:imax, j, 2] = uproc[j*imax:(j+1)*imax, 2]
-
-        ninit = ninit + 1
+            lines_list = re.sub(r"[\[\]()]", "", f.read()).splitlines()
+        saved_iteration, rtime = [float(x) for x in lines_list[0].split()]
+        if not saved_iteration.is_integer():
+            raise ValueError("Restart iteration must be an integer")
+        reference = np.array([float(x) for x in lines_list[1].split()])
+        array = np.array([[float(x) for x in line.split()]
+                          for line in lines_list[2:] if line.strip()])
+        if reference.shape != (neq,) or array.shape != (imax*jmax, 5):
+            raise ValueError("Restart dimensions do not match the configured mesh")
+        if not np.all(np.isfinite(array)) or not np.all(np.isfinite(reference)):
+            raise ValueError("Restart contains non-finite values")
+        resinit[:, 0] = reference
+        # Restart output is j-major. Load every row, including the top boundary.
+        # Old checkpoints contain incorrect coordinates, so use row order here.
+        u[:, :, :] = array[:, 2:5].reshape(jmax, imax, neq).transpose(1, 0, 2)
+        ninit = int(saved_iteration) + 1
+        if ninit >= nmax:
+            raise ValueError("nmax must exceed the next restart iteration")
         print("Restarting at iteration "+str(ninit)+"\n")
     else:
         print('ERROR: irstr must equal 0 or 1!\n')
@@ -438,8 +429,8 @@ def write_output(n, resinit, rtime):
     fp3.write(str(resinit[0])+" "+str(resinit[1])+" "+str(resinit[2])+"\n")
     for j in np.arange(0, jmax, 1):
         for i in np.arange(0, imax, 1):
-            x = (xmax - xmin)*(i)/(imax-1 - 1)
-            y = (ymax - ymin)*(j)/(jmax-1 - 1)
+            x = xmin + (xmax - xmin)*i/(imax - 1)
+            y = ymin + (ymax - ymin)*j/(jmax - 1)
             fp3.write(str(x)+" "+str(y)+" " +
                       str(u[i, j, 0])+" "+str(u[i, j, 1])+" "+str(u[i, j, 2])+"\n")
     fp3.close()
@@ -1210,7 +1201,7 @@ ninit, rtime, resinit = initial(ninit, rtime, resinit)
 set_boundary_conditions()
 
 # Write out inital conditions to solution file
-write_output(ninit, resinit, rtime)
+write_output(ninit - 1 if irstr == 1 else ninit, resinit, rtime)
 
 # Initialize Artificial Viscosity arrays to zero (note: artviscx(i,j) and artviscy(i,j)
 # np.place(artviscx, artviscx == -99.9, 0)
@@ -1297,8 +1288,8 @@ Discretization_Error_Norms(rL1norm, rL2norm, rLinfnorm)
 write_output(n, resinit, rtime)
 
 # Close open files
-fp1.close
-fp2.close
+fp1.close()
+fp2.close()
 #   fclose(fp6); % Uncomment for debug output
 
 PrsMatrix = u[:, :, 0]  # output arrays

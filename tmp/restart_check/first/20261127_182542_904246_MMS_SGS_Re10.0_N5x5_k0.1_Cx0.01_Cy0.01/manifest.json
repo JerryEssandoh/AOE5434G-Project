@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-11-27T23:25:42.941433+00:00",
+  "label": "MMS_SGS_Re10.0_N5x5_k0.1_Cx0.01_Cy0.01",
+  "status": "finished",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\tmp\\restart_check\\cavity.template-to-students.py",
+  "source_sha256": "2138f73531d8a8b4d8345a930065830ef5d6ad84e61044358dcd319425ea462a",
+  "original_source_sha256": "980055de698d245cd0792ba620bc76fd0fa5636b5857645cfadd4bcd346ee629",
+  "input_overrides": {
+    "nmax": 2
+  },
+  "restart": null,
+  "source_settings": {
+    "imax": 5,
+    "jmax": 5,
+    "nmax": 2,
+    "iterout": 1,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "8c35654f220f65fb511811a4a0bbbf710a05e0e4",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-11-27T23:25:42.968490+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "cavity.template-to-students.py"
+  ],
+  "ended_utc": "2026-11-27T23:25:43.072776+00:00",
+  "exit_code": 0,
+  "convergence": "iteration_limit",
+  "plot_exit_code": 0
+}

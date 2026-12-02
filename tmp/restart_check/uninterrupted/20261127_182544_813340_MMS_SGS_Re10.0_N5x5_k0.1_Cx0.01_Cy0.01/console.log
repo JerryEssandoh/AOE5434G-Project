@@ -1,0 +1,14 @@
+rho,V,L,mu,Re:
+1.0 1.0 0.05 0.005 10.0
+Iter. Time (s)   dt (s)      Continuity    x-Momentum    y-Momentum
+
+1 0.003906250000000001 0.003906250000000001 [1.] [1.] [1.]
+
+Iter. Time (s) dt (s) Continuity x-Momentum y-Momentum
+
+Solution failed to converge in 3 iterations!!!
+MMS discretization error norms
+Field              L1             L2           Linf
+p        1.665088e-01   2.171166e-01   5.811712e-01
+u        1.654276e-01   2.801923e-01   5.875342e-01
+v        1.494684e-01   2.518808e-01   5.433251e-01

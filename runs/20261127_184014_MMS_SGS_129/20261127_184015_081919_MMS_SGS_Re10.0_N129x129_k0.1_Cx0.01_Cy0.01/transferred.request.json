@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-01T00:42:36.242431+00:00",
+  "parent_case": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01",
+  "start_checkpoint_iteration": 30000,
+  "until": 50000,
+  "launcher_pid": 50924,
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\run_case.py",
+    "--solver",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01\\cavity.template-to-students.py",
+    "--restart",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01\\restart.out",
+    "--expect-iteration",
+    "30000",
+    "--until",
+    "50000",
+    "--output-root",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261130_194236_MMS_SGS_N129_continue_30000_to_50000"
+  ]
+}
