@@ -2,21 +2,25 @@
   "created_utc": "2026-11-27T23:36:52.461875+00:00",
   "label": "MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01",
   "status": "finished",
-  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\inputs\\33\\cavity.template-to-students.py",
-  "source_sha256": "c1a3118b998cd6402108b16b5c7544ade6def155ddd9c9deb984a5517cc868bd",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_434926_MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01\\solver.continue-to-60000.py",
+  "source_sha256": "2374fd75dd51a9e2922adb391f5a0a62a15e2b911cb44109994730a2d610af58",
   "original_source_sha256": "239610ce3659f192595a73e2ebef5fb63763c03b7d7f0b1a111474b3f8fc8a69",
   "input_overrides": {
-    "nmax": 30001
+    "irstr": 1,
+    "nmax": 60001
   },
-  "restart": null,
+  "restart": {
+    "iteration": 30000,
+    "sha256": "006485b75c947875a1a824b94dda23b1ff05f7383936bbf50fc8f9989b28d636"
+  },
   "source_settings": {
     "imax": 33,
     "jmax": 33,
-    "nmax": 30001,
+    "nmax": 60001,
     "iterout": 500,
     "imms": 1,
     "isgs": 1,
-    "irstr": 0,
+    "irstr": 1,
     "cfl": 0.5,
     "Cx": 0.01,
     "Cy": 0.01,
@@ -36,14 +40,17 @@
   "git_commit": "8c35654f220f65fb511811a4a0bbbf710a05e0e4",
   "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
   "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
-  "started_utc": "2026-11-27T23:36:52.483500+00:00",
+  "started_utc": "2026-12-06T19:42:19.857786+00:00",
   "command": [
     "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
     "-u",
-    "cavity.template-to-students.py"
+    "solver.continue-to-60000.py"
   ],
-  "ended_utc": "2026-11-27T23:46:11.969025+00:00",
-  "exit_code": 0,
   "convergence": "iteration_limit",
+  "output_mode": "Append original history.dat and cavity.dat in place",
+  "checkpoint_write_mode": "Write restart.pending.out, flush/fsync, then replace restart.out with retry",
+  "solver_pid": 42480,
+  "ended_utc": "2026-12-06T19:51:32.043873+00:00",
+  "exit_code": 0,
   "plot_exit_code": 0
 }

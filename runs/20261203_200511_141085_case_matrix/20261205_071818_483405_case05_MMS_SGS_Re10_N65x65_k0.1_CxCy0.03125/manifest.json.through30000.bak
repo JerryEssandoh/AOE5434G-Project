@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-05T12:18:18.511711+00:00",
+  "label": "case05_MMS_SGS_Re10_N65x65_k0.1_CxCy0.03125",
+  "status": "finished",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case05.py",
+  "source_sha256": "99615f9ec5556f87e0c1f45044c981515109f0c6d32f4761e5cba04d053d7cc2",
+  "original_source_sha256": "99615f9ec5556f87e0c1f45044c981515109f0c6d32f4761e5cba04d053d7cc2",
+  "input_overrides": {
+    "nmax": 30001
+  },
+  "restart": null,
+  "source_settings": {
+    "imax": 65,
+    "jmax": 65,
+    "nmax": 30001,
+    "iterout": 500,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.03125,
+    "Cy": 0.03125,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "046729e2c6f9a106ca7906ef547037b4eb90e354",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-05T12:18:18.532335+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "case05.py"
+  ],
+  "ended_utc": "2026-12-05T12:51:57.413795+00:00",
+  "exit_code": 0,
+  "convergence": "iteration_limit",
+  "plot_exit_code": 0
+}

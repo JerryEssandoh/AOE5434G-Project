@@ -1,0 +1,23 @@
+{
+  "status": "finished",
+  "created_utc": "2026-12-05T02:16:09.995902+00:00",
+  "baseline": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_434926_MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01",
+  "baseline_source_sha256": "c1a3118b998cd6402108b16b5c7544ade6def155ddd9c9deb984a5517cc868bd",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\run_case.py",
+    "--solver",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic\\diagnostic.input.py",
+    "--output-root",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic",
+    "--until",
+    "60000",
+    "--name",
+    "MMS_SGS_Re10_N33x33_CFL0.25_matched_pseudotime"
+  ],
+  "iteration_cap": 60000,
+  "note": "Only CFL and iteration cap changed from baseline. Fresh initialization; same pressure rescaling, boundary conditions and numerical method. Authorized simultaneous diagnostic; the sequential matrix stays active.",
+  "solver_launcher_exit_code": 0,
+  "case_folder": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic\\20261204_211610_173525_MMS_SGS_Re10_N33x33_CFL0.25_matched_pseudotime"
+}

@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-05T15:48:56.315380+00:00",
+  "label": "case09_Cavity_PJ_Re100_N65x65_k0.1_CxCy0.01",
+  "status": "finished",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case09.py",
+  "source_sha256": "790cbbb4b94346bc400bb7bb645b6473eed0e3b22777e11e7ad344809458f263",
+  "original_source_sha256": "790cbbb4b94346bc400bb7bb645b6473eed0e3b22777e11e7ad344809458f263",
+  "input_overrides": {
+    "nmax": 30001
+  },
+  "restart": null,
+  "source_settings": {
+    "imax": 65,
+    "jmax": 65,
+    "nmax": 30001,
+    "iterout": 500,
+    "imms": 0,
+    "isgs": 0,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 100.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "046729e2c6f9a106ca7906ef547037b4eb90e354",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-05T15:48:56.334129+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "case09.py"
+  ],
+  "ended_utc": "2026-12-05T16:07:42.966344+00:00",
+  "exit_code": 0,
+  "convergence": "iteration_limit",
+  "plot_exit_code": 0
+}

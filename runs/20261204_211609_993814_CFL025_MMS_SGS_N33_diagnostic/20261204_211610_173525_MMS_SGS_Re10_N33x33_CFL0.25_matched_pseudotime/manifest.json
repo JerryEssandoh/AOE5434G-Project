@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-05T02:16:10.214890+00:00",
+  "label": "MMS_SGS_Re10_N33x33_CFL0.25_matched_pseudotime",
+  "status": "finished",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic\\diagnostic.input.py",
+  "source_sha256": "9f1b6650d44f2bdd7dedd0964be7f214625ed7dbfd9ba7973699e09db03039db",
+  "original_source_sha256": "b91f5284c9b5a85758e8be9d0bf7378683ebd42dab53e312e7d273bd2c8abee7",
+  "input_overrides": {
+    "nmax": 60001
+  },
+  "restart": null,
+  "source_settings": {
+    "imax": 33,
+    "jmax": 33,
+    "nmax": 60001,
+    "iterout": 500,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.25,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "046729e2c6f9a106ca7906ef547037b4eb90e354",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-05T02:16:10.251534+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "diagnostic.input.py"
+  ],
+  "ended_utc": "2026-12-05T02:39:37.619064+00:00",
+  "exit_code": 0,
+  "convergence": "iteration_limit",
+  "plot_exit_code": 0
+}

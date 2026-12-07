@@ -1,0 +1,9 @@
+measurement,value
+history_implied_raw_RMS,0.0005355983835543518
+reconstructed_raw_RMS,0.000535598383606486
+RMS_relative_difference,9.733820774185873e-11
+signed_mean,0.0005344502532652067
+maximum_absolute_residual,0.0006518831237407596
+ring_node_fraction,0.12486992715920915
+ring_squared_residual_fraction,0.13278467117352263
+pressure_rate_CV,2.9956193239377488e-05

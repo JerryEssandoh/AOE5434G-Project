@@ -1,0 +1,99 @@
+{
+  "iteration": 30000,
+  "pseudo_time": 1.8310546875000002,
+  "normalized_continuity": 7.31111655e-06,
+  "first_step_normalization": 73.25808307,
+  "history_implied_raw_RMS": 0.0005355983835543518,
+  "reconstructed_raw_RMS": 0.000535598383606486,
+  "RMS_relative_difference": 9.733820774185873e-11,
+  "signed_mean": 0.0005344502532652067,
+  "spatial_standard_deviation": 3.505075329628393e-05,
+  "residual_min": 0.00047396259516130357,
+  "residual_max": 0.0006518831237407596,
+  "maximum_absolute_residual": 0.0006518831237407596,
+  "maximum_signed_residual": 0.0006518831237407596,
+  "maximum_index_zero_based": [
+    1,
+    31
+  ],
+  "maximum_xy_m": [
+    0.0015625,
+    0.0484375
+  ],
+  "interior_nodes": 961,
+  "ring_nodes": 120,
+  "ring_node_fraction": 0.12486992715920915,
+  "ring_squared_residual_fraction": 0.13278467117352263,
+  "ring_RMS": 0.0005523117717546216,
+  "nonring_RMS": 0.0005331708859331626,
+  "constant_component_energy_fraction": 0.9957173143643342,
+  "beta2_min": 0.6801683099785647,
+  "beta2_max": 0.9353748702424749,
+  "pressure_rate_mean": -0.00044334617573558896,
+  "pressure_rate_std": 1.3280963712274313e-08,
+  "pressure_rate_CV": 2.9956193239377488e-05,
+  "pressure_rate_min": -0.00044342311410755443,
+  "pressure_rate_max": -0.000443332700948791,
+  "pressure_rate_constant_energy_fraction": 0.9999999991026265,
+  "frozen_half_sweep_increment_mean": -1.3529851554430819e-08,
+  "frozen_half_sweep_increment_CV": 2.995619323937938e-05,
+  "dt_min": 6.103515625000001e-05,
+  "dt_max": 6.103515625000001e-05,
+  "field_checkpoint_max_abs_difference": 0.0,
+  "saved_wall_velocity_max_error": 0.0,
+  "pressure_boundary_extrapolation_max_error": 4.440892098500626e-16,
+  "pressure_reference": {
+    "array_index_zero_based": [
+      17,
+      17
+    ],
+    "actual_xy_m": [
+      0.026562500000000003,
+      0.026562500000000003
+    ],
+    "target_xy_m": [
+      0.025,
+      0.025
+    ],
+    "pressure_value": 0.8013338329953574,
+    "target_pressure": 0.8013338329953574,
+    "MMS_pressure_at_actual_array_location": 0.800373268805165,
+    "target_minus_MMS_at_actual_location": 0.0009605641901924145
+  },
+  "frozen_rate_after_reference_projection_RMS": 1.4780651869166288e-08,
+  "frozen_rate_after_reference_projection_RMS_fraction": 3.3338850477306396e-05,
+  "frozen_double_half_sweep_dp_estimate": -2.7059703108861637e-08,
+  "constant_pressure_shift_test": {
+    "shift": 0.125,
+    "max_abs_mass_residual_change": 3.4638958368304884e-14,
+    "RMS_mass_residual_change": 7.095018613350831e-15,
+    "note": "Static copied arrays only; same velocity and MMS source; no time update or boundary reset."
+  },
+  "term_means": {
+    "rho_divergence": 4.359015519944541,
+    "artificial_viscosity_x_plus_y": -0.0013444949226683704,
+    "MMS_mass_source": 4.359825564613945
+  },
+  "late_field_changes": {
+    "20000": {
+      "max_abs_p": 3.4861002973229915e-14,
+      "max_abs_u": 4.773959005888173e-15,
+      "max_abs_v": 6.217248937900877e-15
+    },
+    "25000": {
+      "max_abs_p": 0.0,
+      "max_abs_u": 0.0,
+      "max_abs_v": 0.0
+    },
+    "29000": {
+      "max_abs_p": 0.0,
+      "max_abs_u": 0.0,
+      "max_abs_v": 0.0
+    },
+    "29500": {
+      "max_abs_p": 0.0,
+      "max_abs_u": 0.0,
+      "max_abs_v": 0.0
+    }
+  }
+}

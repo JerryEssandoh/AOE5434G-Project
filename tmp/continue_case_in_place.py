@@ -17,6 +17,8 @@ parser.add_argument('case', type=Path)
 parser.add_argument('--run', action='store_true')
 parser.add_argument('--until', type=int, default=50000)
 parser.add_argument('--expect-iteration', type=int)
+parser.add_argument('--recover-failed', action='store_true', help='Resume a validated, stopped failed case')
+parser.add_argument('--atomic-checkpoints', action='store_true', help='Write checkpoint to a temporary file before replacing the previous one')
 args = parser.parse_args()
 case = args.case.resolve()
 runner.CASE = case
@@ -26,7 +28,13 @@ if args.run:
 
 manifest_path = case / 'manifest.json'
 manifest = json.loads(manifest_path.read_text())
-assert manifest['status'] == 'finished', 'Case must be stopped before continuation'
+if args.recover_failed:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from run_matrix import process_alive
+    assert manifest['status'] == 'failed'
+    assert manifest.get('solver_pid') and process_alive(manifest['solver_pid']) is False
+else:
+    assert manifest['status'] == 'finished', 'Case must be stopped before continuation'
 source_path = case / manifest['command'][-1]
 if not source_path.is_file():
     source_path = case / 'cavity.template-to-students.py'
@@ -66,6 +74,28 @@ for stream, name in [('fp1', 'history.dat'), ('fp2', 'cavity.dat')]:
         '    ' + line if line.strip() else line for line in block.splitlines(keepends=True)) + source[end:]
 if '        fp1.flush()' not in source:
     source = source.replace('        print(str(n)+', '        fp1.flush()\n        print(str(n)+')
+if args.atomic_checkpoints and 'def _commit_checkpoint_with_retry(' not in source:
+    helper = '''def _commit_checkpoint_with_retry(temporary, destination):
+    # Preserve the previous complete checkpoint if replacement is temporarily blocked.
+    import os
+    import time
+    for attempt in range(31):
+        try:
+            os.replace(temporary, destination)
+            return
+        except OSError:
+            if attempt == 30:
+                raise
+            time.sleep(1)
+
+
+'''
+    assert source.count('def write_output(') == 1
+    assert source.count('fp3 = open("restart.out", \'w\')') == 1
+    assert source.count('    fp3.close()') == 1
+    source = source.replace('def write_output(', helper + 'def write_output(')
+    source = source.replace('fp3 = open("restart.out", \'w\')', 'fp3 = open("restart.pending.out", \'w\')')
+    source = source.replace('    fp3.close()', '    fp3.flush()\n    os.fsync(fp3.fileno())\n    fp3.close()\n    _commit_checkpoint_with_retry("restart.pending.out", "restart.out")')
 ast.parse(source)
 for name in ('manifest.json', 'history.dat', 'restart.out'):
     backup = case / (name + f'.through{start_iteration}.bak')
@@ -81,6 +111,8 @@ manifest.update(status='prepared', source_path=str(solver),
                 input_overrides={'irstr': 1, 'nmax': args.until + 1},
                 output_mode='Append original history.dat and cavity.dat in place',
                 command=[sys.executable, '-u', solver.name])
+if args.atomic_checkpoints:
+    manifest['checkpoint_write_mode'] = 'Write restart.pending.out, flush/fsync, then replace restart.out with retry'
 manifest_path.write_text(json.dumps(manifest, indent=2) + '\n')
 with (case / 'continuation-launcher.log').open('w') as log:
     process = subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), str(case), '--run', '--until', str(args.until)],

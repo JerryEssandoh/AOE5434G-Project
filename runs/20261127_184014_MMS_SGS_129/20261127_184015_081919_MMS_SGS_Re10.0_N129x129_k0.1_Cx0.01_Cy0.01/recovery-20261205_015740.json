@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-05T06:57:40.227337+00:00",
+  "recovered_iteration": 141000,
+  "old_checkpoint_iteration": 140500,
+  "history_preserved": true,
+  "reconstructed_raw_RMS": 4.092603357033084e-05,
+  "history_implied_raw_RMS": 4.092603353809943e-05,
+  "relative_RMS_difference": 7.875528146502678e-10,
+  "field_zone": 141000,
+  "normalization_reference": [
+    145.21536139,
+    2793.68664115,
+    2896.50117401
+  ],
+  "note": "Checkpoint recovered from complete i-major field zone, written in j-major checkpoint order."
+}

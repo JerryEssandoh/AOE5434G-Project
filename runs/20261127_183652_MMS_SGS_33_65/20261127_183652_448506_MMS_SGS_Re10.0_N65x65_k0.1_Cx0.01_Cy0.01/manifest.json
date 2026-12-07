@@ -2,21 +2,21 @@
   "created_utc": "2026-11-27T23:36:52.474203+00:00",
   "label": "MMS_SGS_Re10.0_N65x65_k0.1_Cx0.01_Cy0.01",
   "status": "finished",
-  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_448506_MMS_SGS_Re10.0_N65x65_k0.1_Cx0.01_Cy0.01\\solver.continue-to-50000.py",
-  "source_sha256": "c132455f675b7f24e705905eed6fe13f7c8cd77534a4d03b07412eb4da261cfb",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_448506_MMS_SGS_Re10.0_N65x65_k0.1_Cx0.01_Cy0.01\\solver.continue-to-60000.py",
+  "source_sha256": "6f61b75314d86b08176cafacec4000fb3d022500d4a1a48fb79252d5b84c69cf",
   "original_source_sha256": "d3f6ca6a0c6986634ae5d21d2a4bda5f0a79f550ba95767e67709ee3af2b658d",
   "input_overrides": {
     "irstr": 1,
-    "nmax": 50001
+    "nmax": 60001
   },
   "restart": {
-    "iteration": 30000,
-    "sha256": "a72bf0788f6c22602c0553c6ef3d99143dfc377b8047182bb26ba8e6de10c482"
+    "iteration": 50000,
+    "sha256": "f24f3818eee05e212b55f6f9753ae17ff545448a5f871cce03a4ea7b13fa6e26"
   },
   "source_settings": {
     "imax": 65,
     "jmax": 65,
-    "nmax": 50001,
+    "nmax": 60001,
     "iterout": 500,
     "imms": 1,
     "isgs": 1,
@@ -40,16 +40,17 @@
   "git_commit": "8c35654f220f65fb511811a4a0bbbf710a05e0e4",
   "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
   "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
-  "started_utc": "2026-12-01T02:00:10.404960+00:00",
+  "started_utc": "2026-12-06T19:51:40.019069+00:00",
   "command": [
     "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
     "-u",
-    "solver.continue-to-50000.py"
+    "solver.continue-to-60000.py"
   ],
   "convergence": "iteration_limit",
   "output_mode": "Append original history.dat and cavity.dat in place",
-  "solver_pid": 5004,
-  "ended_utc": "2026-12-01T02:24:12.156654+00:00",
+  "solver_pid": 2452,
+  "checkpoint_write_mode": "Write restart.pending.out, flush/fsync, then replace restart.out with retry",
+  "ended_utc": "2026-12-06T20:06:42.708028+00:00",
   "exit_code": 0,
   "plot_exit_code": 0
 }

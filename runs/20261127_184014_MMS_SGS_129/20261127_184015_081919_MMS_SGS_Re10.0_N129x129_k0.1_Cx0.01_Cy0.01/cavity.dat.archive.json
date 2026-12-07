@@ -1,0 +1,71 @@
+{
+  "uncompressed_file": "cavity.dat",
+  "uncompressed_sha256": "57f1645578aa7f731e87288bd1e558190034f8ed4b84310f5d65f95f232e319f",
+  "uncompressed_size_bytes": 1431348116,
+  "compressed_size_bytes": 589441673,
+  "source": "Exact immutable field snapshot from the unpublished Git LFS object",
+  "restore_command": "python restore_field_archives.py",
+  "parts": [
+    {
+      "file": "cavity.dat.gz.part001",
+      "sha256": "67f32a80eae45d502f103582e89e2cea9c2791985f0a2916c2754023083a6215",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part002",
+      "sha256": "563d854f777e1424de2ae731f29518b8b76804ddd2831a0fc1f428aea9e329bd",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part003",
+      "sha256": "72ecc3ea4f6d9109108fc79154539c3031b15b5bda9b513c2d91d8b08634127b",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part004",
+      "sha256": "0b63300f362d31b738cb6ddd3894571d4dfda0b5a00c0f9181f8ab5bca8035f6",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part005",
+      "sha256": "e471243133ef051735cd17b832bbbedb394e3e7b2c0739542324cf29cc9038e3",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part006",
+      "sha256": "9abc62fbc50b8c0916957bc89211372d2dfab1fb3919a1c6bd6ce26360a084f3",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part007",
+      "sha256": "4fb3b3464c229c47b51dc0aec61b0bc23115ff42144ae8339806113bab39011b",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part008",
+      "sha256": "bf382140d0c0bbeafa90c149afdb7e28708410c0a6bfddafa17516c33a8c9d57",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part009",
+      "sha256": "7aae23ca52591bd41532f55119c49b4961daa0e4f0d699eade25680de586ba37",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part010",
+      "sha256": "9eaabd8e41de890d0d78c294a88bf9198ead64e27cdb3b657645ddb19a83e106",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part011",
+      "sha256": "cfdb802573d9127b7453234320c1553e7d4f7fa80b05f1c32e0c8f3b15337f41",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part012",
+      "sha256": "d2b76f2b9100ecc2ab74a841ac7b2fe0386073070704dd2de5f977f4a289c43b",
+      "size_bytes": 12724873
+    }
+  ],
+  "compressed_sha256": "02a7e7cbd6f76c0ea11de9d8381169ccdf5ebf3a9ef73615490edab7a09509fc"
+}

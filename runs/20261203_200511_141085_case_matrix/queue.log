@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\tanis\Projects\AOE5434G-Project\run_matrix.py", line 239, in <module>
+    run(args.run.resolve())
+    ~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\tanis\Projects\AOE5434G-Project\run_matrix.py", line 176, in run
+    raise RuntimeError(f"Existing case {entry['id']} stopped unsuccessfully")
+RuntimeError: Existing case 3 stopped unsuccessfully

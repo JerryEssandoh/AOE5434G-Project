@@ -1,0 +1,12 @@
+{
+  "all_original_completed_case_files_unchanged": true,
+  "verified_files": [
+    "manifest.json",
+    "cavity.template-to-students.py",
+    "history.dat",
+    "restart.out",
+    "cavity.dat",
+    "console.log"
+  ],
+  "active_files_accessed": false
+}

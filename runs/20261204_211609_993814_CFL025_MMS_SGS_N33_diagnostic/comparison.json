@@ -1,0 +1,15 @@
+{
+  "baseline": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_434926_MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01",
+  "diagnostic": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic\\20261204_211610_173525_MMS_SGS_Re10_N33x33_CFL0.25_matched_pseudotime",
+  "common_pseudo_time": 1.8310546875000002,
+  "baseline_last_iteration": 30000,
+  "diagnostic_last_iteration": 60000,
+  "baseline_first_step_continuity_RMS": 73.25808307,
+  "diagnostic_first_step_continuity_RMS": 73.56682124,
+  "baseline_raw_RMS_at_common_end": 0.0005355983835543518,
+  "diagnostic_raw_RMS_at_common_end": 0.0005355950739136577,
+  "raw_RMS_ratio_lower_CFL_to_baseline": 0.9999938206671347,
+  "baseline_normalized_at_common_end": 7.31111655e-06,
+  "diagnostic_normalized_at_common_end": 7.28038897e-06,
+  "note": "Raw RMS reconstructed using each run's stored first-step reference. CSV uses linear interpolation within the common pseudo-time range. Assess the curves for a plateau before drawing a CFL conclusion."
+}

@@ -1,2 +1,9 @@
 __pycache__/
 *.py[cod]
+runs/**/queue.lock
+runs/**/queue.json.tmp
+runs/**/restart.pending.out
+runs/**/restart.recovered.pending.out
+# Full 200000-iteration field is shared as a lossless .gz archive.
+/runs/20261127_184014_MMS_SGS_129/20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01/cavity.dat
+/runs/20261127_184014_MMS_SGS_129/20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01/cavity.dat.gz

@@ -1,0 +1,15 @@
+{
+  "status": "launched",
+  "after_iteration": 100000,
+  "target_iteration": 150000,
+  "updated_utc": "2026-12-04T00:20:21.164894+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\tmp\\continue_case_in_place.py",
+    "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01",
+    "--expect-iteration",
+    "100000",
+    "--until",
+    "150000"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source_case": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261127_183652_MMS_SGS_33_65\\20261127_183652_434926_MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01",
+  "snapshot_files": {
+    "manifest.json": {
+      "sha256": "91377cd56bd72c9604fda7a0040d063e4b39bf9d1d9d916c1d76fd868c08ccfe",
+      "size_bytes": 1583,
+      "mtime_ns": 1795823172551670700
+    },
+    "cavity.template-to-students.py": {
+      "sha256": "c1a3118b998cd6402108b16b5c7544ade6def155ddd9c9deb984a5517cc868bd",
+      "size_bytes": 48791,
+      "mtime_ns": 1795822612435516100
+    },
+    "history.dat": {
+      "sha256": "309ab25a4e3ed8a42e962527dba33fc98c437813c4aad8c2725fa668c29a629e",
+      "size_bytes": 225084,
+      "mtime_ns": 1795823171955699500
+    },
+    "restart.out": {
+      "sha256": "006485b75c947875a1a824b94dda23b1ff05f7383936bbf50fc8f9989b28d636",
+      "size_bytes": 90783,
+      "mtime_ns": 1795823171955699500
+    },
+    "cavity.dat": {
+      "sha256": "be07dcee72b3102632e5e188b2b8c7d9c7f48788b298b1750409ddd01bceda0e",
+      "size_bytes": 13673331,
+      "mtime_ns": 1795823171955699500
+    },
+    "console.log": {
+      "sha256": "3e8158e63fc55405e51c5cb7669e86ec392f1210fee93c2ab2b45f90074af31e",
+      "size_bytes": 306179,
+      "mtime_ns": 1795823171940904800
+    }
+  },
+  "scope": "Completed baseline only; no active files or processes touched"
+}

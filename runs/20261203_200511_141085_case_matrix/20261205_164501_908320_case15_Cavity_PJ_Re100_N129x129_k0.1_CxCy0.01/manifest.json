@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-12-05T21:45:01.931556+00:00",
+  "label": "case15_Cavity_PJ_Re100_N129x129_k0.1_CxCy0.01",
+  "status": "running",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\20261205_164501_908320_case15_Cavity_PJ_Re100_N129x129_k0.1_CxCy0.01\\solver.continue-to-200000.py",
+  "source_sha256": "c6448fbfb8478f0773b798f782baec00b9a6081ae08904108b094af0a8130251",
+  "original_source_sha256": "20d8fcc160ade2ca4107adb358b03f416826f8252492ee6708b9f7042d92a117",
+  "input_overrides": {
+    "irstr": 1,
+    "nmax": 200001
+  },
+  "restart": {
+    "iteration": 30000,
+    "sha256": "dd0a21e14798ed936b0a4ca675523268bb44c4b0842d99792f1577db881fa033"
+  },
+  "source_settings": {
+    "imax": 129,
+    "jmax": 129,
+    "nmax": 200001,
+    "iterout": 500,
+    "imms": 0,
+    "isgs": 0,
+    "irstr": 1,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 100.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "046729e2c6f9a106ca7906ef547037b4eb90e354",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-07T21:59:58.089565+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "solver.continue-to-200000.py"
+  ],
+  "convergence": "unknown",
+  "output_mode": "Append original history.dat and cavity.dat in place",
+  "checkpoint_write_mode": "Write restart.pending.out, flush/fsync, then replace restart.out with retry",
+  "solver_pid": 11124
+}
