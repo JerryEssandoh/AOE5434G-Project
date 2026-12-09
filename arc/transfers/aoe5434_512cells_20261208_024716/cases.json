@@ -1,0 +1,17 @@
+[
+  {
+    "folder": "cases/MMS_SGS_Re10_N513",
+    "label": "MMS_SGS_Re10_N513",
+    "target_iteration": 300000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re500_N513",
+    "label": "Cavity_SGS_Re500_N513",
+    "target_iteration": 300000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re1000_N513",
+    "label": "Cavity_SGS_Re1000_N513",
+    "target_iteration": 300000
+  }
+]

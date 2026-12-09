@@ -1,176 +1,428 @@
 {
-  "prepared_utc": "2026-12-07T22:17:59.053970+00:00",
+  "prepared_utc": "2026-12-09T01:48:13.048370+00:00",
   "cases": [
     {
       "case_id": 1,
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        33,
+        33
+      ],
+      "cfl": 0.5,
       "status": "finished",
+      "outcome": "iteration_limit",
       "last_history_iteration": 60000,
       "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
       "normalized_residuals": [
         7.31111655e-06,
         1.67337075e-09,
         1.59387307e-09
-      ]
+      ],
+      "folder": "runs/20261127_183652_MMS_SGS_33_65/20261127_183652_434926_MMS_SGS_Re10.0_N33x33_k0.1_Cx0.01_Cy0.01"
     },
     {
       "case_id": 2,
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
       "status": "finished",
+      "outcome": "iteration_limit",
       "last_history_iteration": 60000,
       "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
       "normalized_residuals": [
         1.03350324e-06,
         4.15902665e-11,
         3.99738676e-11
-      ]
+      ],
+      "folder": "runs/20261127_183652_MMS_SGS_33_65/20261127_183652_448506_MMS_SGS_Re10.0_N65x65_k0.1_Cx0.01_Cy0.01"
     },
     {
       "case_id": 3,
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        129,
+        129
+      ],
+      "cfl": 0.5,
       "status": "finished",
+      "outcome": "iteration_limit",
       "last_history_iteration": 200000,
       "checkpoint_iteration": 200000,
+      "target_iteration": 200000,
       "normalized_residuals": [
         1.25821994e-07,
         1.38668616e-11,
         2.59957224e-11
-      ]
-    },
-    {
-      "case_id": 4,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        4.81920278e-07,
-        1.93816379e-11,
-        1.86383299e-11
-      ]
-    },
-    {
-      "case_id": 5,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        5.45559999e-06,
-        2.19799305e-10,
-        2.11289487e-10
-      ]
-    },
-    {
-      "case_id": 6,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        0.00255895,
-        2.33999233e-07,
-        0.00017078
-      ]
-    },
-    {
-      "case_id": 7,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        0.00241865,
-        2.72608026e-08,
-        0.00010561
-      ]
-    },
-    {
-      "case_id": 8,
-      "status": "running",
-      "last_history_iteration": 87720,
-      "checkpoint_iteration": 87500,
-      "normalized_residuals": [
-        0.00181161,
-        1.27841317e-08,
-        0.00016361
-      ]
-    },
-    {
-      "case_id": 9,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        0.00240745,
-        7.60870811e-16,
-        1.21310972e-12
-      ]
-    },
-    {
-      "case_id": 10,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        0.00117916,
-        1.99090993e-09,
-        7.71320286e-05
-      ]
-    },
-    {
-      "case_id": 11,
-      "status": "finished",
-      "last_history_iteration": 60000,
-      "checkpoint_iteration": 60000,
-      "normalized_residuals": [
-        8.38551332e-05,
-        4.51547069e-09,
-        3.50090662e-06
-      ]
-    },
-    {
-      "case_id": 12,
-      "status": "running",
-      "last_history_iteration": 33010,
-      "checkpoint_iteration": 33000,
-      "normalized_residuals": [
-        0.00254345,
-        2.16672664e-05,
-        0.02151644
-      ]
-    },
-    {
-      "case_id": 13,
-      "status": "running",
-      "last_history_iteration": 33000,
-      "checkpoint_iteration": 33000,
-      "normalized_residuals": [
-        0.0138083,
-        0.00025111,
-        0.03566788
-      ]
-    },
-    {
-      "case_id": 15,
-      "status": "running",
-      "last_history_iteration": 35550,
-      "checkpoint_iteration": 35500,
-      "normalized_residuals": [
-        0.01234889,
-        5.09425714e-05,
-        0.20327526
-      ]
+      ],
+      "folder": "runs/20261127_184014_MMS_SGS_129/20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01"
     },
     {
       "case_id": 16,
+      "mode": "MMS",
+      "method": "PJ",
+      "Re": 10.0,
+      "grid": [
+        33,
+        33
+      ],
+      "cfl": 0.5,
       "status": "finished",
+      "outcome": "iteration_limit",
       "last_history_iteration": 60000,
       "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
       "normalized_residuals": [
         7.24536597e-06,
         1.65903815e-15,
         1.57433049e-15
-      ]
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_064025_061628_case16_MMS_PJ_Re10_N33x33_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 4,
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        4.81920278e-07,
+        1.93816379e-11,
+        1.86383299e-11
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_064501_206541_case04_MMS_SGS_Re10_N65x65_k0.1_CxCy0.0078125"
+    },
+    {
+      "case_id": 5,
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        5.45559999e-06,
+        2.19799305e-10,
+        2.11289487e-10
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_071818_483405_case05_MMS_SGS_Re10_N65x65_k0.1_CxCy0.03125"
+    },
+    {
+      "case_id": 6,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 100.0,
+      "grid": [
+        33,
+        33
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        0.00255895,
+        2.33999233e-07,
+        0.00017078
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_075158_118434_case06_Cavity_SGS_Re100_N33x33_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 7,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 100.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        0.00241865,
+        2.72608026e-08,
+        0.00010561
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_080014_746158_case07_Cavity_SGS_Re100_N65x65_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 8,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 100.0,
+      "grid": [
+        129,
+        129
+      ],
+      "cfl": 0.5,
+      "status": "interrupted",
+      "outcome": "stopped_by_user",
+      "last_history_iteration": 124850,
+      "checkpoint_iteration": 124500,
+      "target_iteration": 200000,
+      "normalized_residuals": [
+        0.00181172,
+        2.52967524e-09,
+        5.0063754e-05
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_083326_607545_case08_Cavity_SGS_Re100_N129x129_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 9,
+      "mode": "Cavity",
+      "method": "PJ",
+      "Re": 100.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        0.00240745,
+        7.60870811e-16,
+        1.21310972e-12
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_104856_288924_case09_Cavity_PJ_Re100_N65x65_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 10,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 100.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        0.00117916,
+        1.99090993e-09,
+        7.71320286e-05
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_110743_572070_case10_Cavity_SGS_Re100_N65x65_k0.01_CxCy0.01"
+    },
+    {
+      "case_id": 11,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 100.0,
+      "grid": [
+        65,
+        65
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        8.38551332e-05,
+        4.51547069e-09,
+        3.50090662e-06
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_114116_083668_case11_Cavity_SGS_Re100_N65x65_k0.5_CxCy0.01"
+    },
+    {
+      "case_id": 12,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 500.0,
+      "grid": [
+        129,
+        129
+      ],
+      "cfl": 0.5,
+      "status": "interrupted",
+      "outcome": "stopped_by_user",
+      "last_history_iteration": 133500,
+      "checkpoint_iteration": 133500,
+      "target_iteration": 200000,
+      "normalized_residuals": [
+        0.00036433,
+        1.48063514e-08,
+        1.18599937e-05
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_121441_166624_case12_Cavity_SGS_Re500_N129x129_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 13,
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 1000.0,
+      "grid": [
+        129,
+        129
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 200000,
+      "checkpoint_iteration": 200000,
+      "target_iteration": 200000,
+      "normalized_residuals": [
+        0.00404196,
+        8.0370075e-07,
+        0.00015928
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_143044_664615_case13_Cavity_SGS_Re1000_N129x129_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": 15,
+      "mode": "Cavity",
+      "method": "PJ",
+      "Re": 100.0,
+      "grid": [
+        129,
+        129
+      ],
+      "cfl": 0.5,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 200000,
+      "checkpoint_iteration": 200000,
+      "target_iteration": 200000,
+      "normalized_residuals": [
+        0.00180386,
+        2.35766003e-14,
+        1.84992107e-10
+      ],
+      "folder": "runs/20261203_200511_141085_case_matrix/20261205_164501_908320_case15_Cavity_PJ_Re100_N129x129_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": "CFL025",
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        33,
+        33
+      ],
+      "cfl": 0.25,
+      "status": "finished",
+      "outcome": "iteration_limit",
+      "last_history_iteration": 60000,
+      "checkpoint_iteration": 60000,
+      "target_iteration": 60000,
+      "normalized_residuals": [
+        7.28038897e-06,
+        6.92353689e-10,
+        6.62430375e-10
+      ],
+      "folder": "runs/20261204_211609_993814_CFL025_MMS_SGS_N33_diagnostic/20261204_211610_173525_MMS_SGS_Re10_N33x33_CFL0.25_matched_pseudotime"
+    },
+    {
+      "case_id": "Fine",
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 500.0,
+      "grid": [
+        257,
+        257
+      ],
+      "cfl": 0.5,
+      "status": "running",
+      "outcome": "running",
+      "last_history_iteration": 62420,
+      "checkpoint_iteration": 62000,
+      "target_iteration": 300000,
+      "normalized_residuals": [
+        0.04903123,
+        0.00013277,
+        0.40674894
+      ],
+      "folder": "runs/20261207_204713_471683_Cavity_SGS_N257_Re500_Re1000/20261207_204713_631664_Cavity_SGS_Re500_N257x257_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": "Fine",
+      "mode": "Cavity",
+      "method": "SGS",
+      "Re": 1000.0,
+      "grid": [
+        257,
+        257
+      ],
+      "cfl": 0.5,
+      "status": "running",
+      "outcome": "running",
+      "last_history_iteration": 62370,
+      "checkpoint_iteration": 62000,
+      "target_iteration": 300000,
+      "normalized_residuals": [
+        0.11731165,
+        0.00077498,
+        0.610692
+      ],
+      "folder": "runs/20261207_204713_471683_Cavity_SGS_N257_Re500_Re1000/20261207_204713_651182_Cavity_SGS_Re1000_N257x257_k0.1_CxCy0.01"
+    },
+    {
+      "case_id": "Fine",
+      "mode": "MMS",
+      "method": "SGS",
+      "Re": 10.0,
+      "grid": [
+        257,
+        257
+      ],
+      "cfl": 0.5,
+      "status": "running",
+      "outcome": "running",
+      "last_history_iteration": 62180,
+      "checkpoint_iteration": 62000,
+      "target_iteration": 300000,
+      "normalized_residuals": [
+        0.03188899,
+        0.00014618,
+        0.00042413
+      ],
+      "folder": "runs/20261207_205246_419511_MMS_SGS_Re10_N257/20261207_205246_498229_MMS_SGS_Re10_N257x257_k0.1_CxCy0.01"
     }
   ],
-  "scope": "Progress snapshot; simulations remained running",
   "lossless_field_archives": [
     {
-      "archive_parts_folder": "runs/20261127_184014_MMS_SGS_129/20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01",
+      "folder": "runs\\20261127_184014_MMS_SGS_129\\20261127_184015_081919_MMS_SGS_Re10.0_N129x129_k0.1_Cx0.01_Cy0.01",
       "uncompressed_file": "cavity.dat",
       "uncompressed_sha256": "57f1645578aa7f731e87288bd1e558190034f8ed4b84310f5d65f95f232e319f",
       "uncompressed_size_bytes": 1431348116,
@@ -240,6 +492,323 @@
         }
       ],
       "compressed_sha256": "02a7e7cbd6f76c0ea11de9d8381169ccdf5ebf3a9ef73615490edab7a09509fc"
+    },
+    {
+      "folder": "runs\\20261203_200511_141085_case_matrix\\20261205_083326_607545_case08_Cavity_SGS_Re100_N129x129_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "70772fa4415537dc65c4efc18db0da308242394d7c8433c7591466f593a17919",
+      "uncompressed_size_bytes": 377306852,
+      "compressed_size_bytes": 140194385,
+      "compressed_sha256": "69bb1c9fc37e06c502d156cd1fb6ae9a54b0d3233be51b84ff4b1507b292c467",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "e5c035b83a57c44236bd5dd46e0b0c5672e69d8b5c24fbe44c8bb6a56e9dbeea",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "b30d40b22ee848066727f0b3f921b316bbf56612345a96ec9e918c09f806f273",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "d92f041a46bcd3584dd4c29e49a11e9110544b1b7b6616ba5feae48a0557344c",
+          "size_bytes": 35336785
+        }
+      ],
+      "last_complete_zone_iteration": 124000,
+      "observed_raw_size_bytes": 378795789,
+      "captured_utc": "2026-12-09T01:40:11.142424+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261203_200511_141085_case_matrix\\20261205_121441_166624_case12_Cavity_SGS_Re500_N129x129_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "e8177ce061f599ebd06eb950ecbd8ee4a3dff7efa2da9e8b1be3c252c224345a",
+      "uncompressed_size_bytes": 399091722,
+      "compressed_size_bytes": 149086743,
+      "compressed_sha256": "ec9e5c9f34b9e496437ac9f411668db989f90266b3dfbaf157ddd464f7a5c086",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "6a70647de609a9873f83b684f97837173772e07aced85875cbe72e75179fb769",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "e84212e3e9acda0389bcaa755b7d59e4e93f048683dc97730046bbb6a7b07e27",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "ad8cfbb9e279585713b0fcae198f8be4e18a0508c3c22e93a098ef48223a53b1",
+          "size_bytes": 44229143
+        }
+      ],
+      "last_complete_zone_iteration": 133000,
+      "observed_raw_size_bytes": 400576065,
+      "captured_utc": "2026-12-09T01:40:45.102561+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261203_200511_141085_case_matrix\\20261205_143044_664615_case13_Cavity_SGS_Re1000_N129x129_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "ad3f4e27b1c1889bcf3eeba9f809b813d909ae0bc18f7dfafffa38703f8a480f",
+      "uncompressed_size_bytes": 598842801,
+      "compressed_size_bytes": 223997957,
+      "compressed_sha256": "b3dea6d93b0eb7c57743a772f323769c20f34203562e009041bafb00e3d9b515",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "06956291cf28a6485336b8401d13e2b493610530ee35188649cb3ba0e374b7db",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "6a2f1fce1775aac6c6f71b16a16f17e9e136d9bc67bdc44d8a625b5dfee6e018",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "df906e5a8ce0d0bcf504cca3d92c5744838edc4274bac8430512f5df1417d03b",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part004",
+          "sha256": "4ccd570e85e6e665a1a21b093f77ba5ebef4a4145e1897e715d4f8d03dd534f2",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part005",
+          "sha256": "d82cb5a63d40c2793c68a83c4a8c2bf477fbe58f526787409b6463f6c8878948",
+          "size_bytes": 14282757
+        }
+      ],
+      "last_complete_zone_iteration": 200000,
+      "observed_raw_size_bytes": 598842801,
+      "captured_utc": "2026-12-09T01:41:25.351273+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261203_200511_141085_case_matrix\\20261205_164501_908320_case15_Cavity_PJ_Re100_N129x129_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "60ba8c93d7350821ec166c4d5d7e7c5f8decf5d7c27a7454542dcb079ec718e0",
+      "uncompressed_size_bytes": 602772540,
+      "compressed_size_bytes": 224170095,
+      "compressed_sha256": "5765789c9b06f6ce8eeadd7ee8e51eb4dc8a9c535930c132249957737347186f",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "790a3c4d9080c96d3729d3c8e8a391ae5ad427cfd52ef8ca73445f7cba6ad234",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "23735049b92a4eecac23439a37de65d416011e0470d1ae296209d742f7be4d85",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "e1ebbd78006c3ed8a7c11e8ebf8b6fad8dc8f84b24451f9a11e819cba0feee1a",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part004",
+          "sha256": "a8410a61b9e4ccf63bbe8345a44c41223939f278b1b3280b850779ff61f527cc",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part005",
+          "sha256": "69c325933b00499813914b33ab375c3e3d5bc522cb02ab2d9df4777e3de58e66",
+          "size_bytes": 14454895
+        }
+      ],
+      "last_complete_zone_iteration": 200000,
+      "observed_raw_size_bytes": 602772540,
+      "captured_utc": "2026-12-09T01:42:15.289981+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261207_204713_471683_Cavity_SGS_N257_Re500_Re1000\\20261207_204713_631664_Cavity_SGS_Re500_N257x257_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "6fcf2e01f24bd60b11d77998d5754abe68b94ac9a23e578b392db7830c81d31a",
+      "uncompressed_size_bytes": 743678594,
+      "compressed_size_bytes": 273827214,
+      "compressed_sha256": "7a2ae1119fd963cbd1b0742b40f87a2e4a1a05974e659012d4f8adc1a358980c",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "2dc853b21daccb2b4a3db6b72b0644bd3fd7952d187e46af78c15f7a8dc3da34",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "ca0995cbcebb5935364662458045b54e8c3c7dca34c7418caf99eeca9b13fb62",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "e450047b13d77c5abbb2f2cf86024d64b75e3b7a7f002f98e1636a85848f8a90",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part004",
+          "sha256": "327eecc6fc01379d420a66b82c92c17f0d22327d67dd84af34dda31b75b03b8a",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part005",
+          "sha256": "42c11d2488043be713707325f9210cdb7c8af82c3ea5e48ab31fbd2dd321e324",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part006",
+          "sha256": "05c64a1b5ad805255ccfd5cc3b9a26fa24ef4eaa88366dcf1a74b56c4ed0078e",
+          "size_bytes": 11683214
+        }
+      ],
+      "last_complete_zone_iteration": 61500,
+      "observed_raw_size_bytes": 749684962,
+      "captured_utc": "2026-12-09T01:43:13.918377+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261207_204713_471683_Cavity_SGS_N257_Re500_Re1000\\20261207_204713_651182_Cavity_SGS_Re1000_N257x257_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "04e22aa1a1db59a29d2e37ff6d2f1b1e7a73c0f041ff4893feb08fad8cfeb425",
+      "uncompressed_size_bytes": 742332288,
+      "compressed_size_bytes": 274165333,
+      "compressed_sha256": "b366df23c2efe0d7dbc00163b12db0630eedbc8130f47fdcc082c649fc6280ef",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "0e15dcf948c98a22beaa9f17a1e72f91c42408d276e69d0de3572319cd60e3aa",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "52b03855ddc5bddda7febc1398b86ed7e3bc2aacbb65a15f54b1637eb2fc725c",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "3e9b273518ef39451cc77e9d92ec6ec7775080409896edcd45fa95ab0416d5b9",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part004",
+          "sha256": "8a6a27c7b7b4d087ef7e317c6fbb05794ec3db7a934481d5b077fc4e23ae9670",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part005",
+          "sha256": "800e50ded4e7d9834e3dda8b1fd9b7ed4357e35c61661a0717724daa8182d86c",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part006",
+          "sha256": "2f69506cb283529f43da9237d9be5061a29379e893b853f3b686a98ab67c2a6e",
+          "size_bytes": 12021333
+        }
+      ],
+      "last_complete_zone_iteration": 61500,
+      "observed_raw_size_bytes": 748329791,
+      "captured_utc": "2026-12-09T01:44:11.617333+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
+    },
+    {
+      "folder": "runs\\20261207_205246_419511_MMS_SGS_Re10_N257\\20261207_205246_498229_MMS_SGS_Re10_N257x257_k0.1_CxCy0.01",
+      "uncompressed_file": "cavity.dat",
+      "uncompressed_sha256": "b1be134dcfb6f25f5f4bd5b1e55244712ca16d108eb4d432f396d8077e46ae41",
+      "uncompressed_size_bytes": 1686916133,
+      "compressed_size_bytes": 710676126,
+      "compressed_sha256": "72722ff54ea4f7a08d1c9caca7eeb7e637de1a1050da68ee55ac4e2dcc1fae1a",
+      "parts": [
+        {
+          "file": "cavity.dat.gz.part001",
+          "sha256": "2a028052d1c6966983db950ed92c26029371e31e32560e4c2dbdab7022034c71",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part002",
+          "sha256": "a06290de51fd0386d797ab0bff317b87fc92c9604727b799a5d6d1cc5f6d068f",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part003",
+          "sha256": "2f97cd007ee90160ba0df45ee5fe07cc5390ae506cac4390aecdbcd8e18ac34f",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part004",
+          "sha256": "59cc8f4d881fde79271e0c4ed84c1cccae2ea2caaf465f046551635b577f2314",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part005",
+          "sha256": "c953d31524891a7f24fb6b143c21ff1884a65cfac90d30a71756d0832390d0f4",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part006",
+          "sha256": "ace3806884ade41cb74707a54f8ee507397613b99e3bceaa4bc0b90b3aa6b505",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part007",
+          "sha256": "4f25d63f141f8672873736f9126d100316b76429b1c568d7d4895a423edbc546",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part008",
+          "sha256": "8659f4ffc40aa8e2ca5eb3e0c4ba8758d5af59712fa02f0d85733211b3e7f667",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part009",
+          "sha256": "d039b07b5b929f7c0045c098955b2ec13204cf14ae7e44519a6cac1a0940752f",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part010",
+          "sha256": "d3a6e7845fd31fb8d39e23b735fa2292681695ed5ca7c250162278696fe9df43",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part011",
+          "sha256": "056b302210c56c4dfe0222470729a2cdbe89aa6b323567da09069ed6a283c95c",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part012",
+          "sha256": "42eeb6c642c862a75d4f08a6ef13a5fffb1001f477b31d9681999080f66ccbdf",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part013",
+          "sha256": "6f05d836577851b4693c9f2d51da66a898045d99168dbddaa68f026abbdd33bc",
+          "size_bytes": 52428800
+        },
+        {
+          "file": "cavity.dat.gz.part014",
+          "sha256": "350d233e9aeef219e96290c94a1c4f9e3c1fbb875391bb0e85af3a63e2b5849f",
+          "size_bytes": 29101726
+        }
+      ],
+      "last_complete_zone_iteration": 61500,
+      "observed_raw_size_bytes": 1700458684,
+      "captured_utc": "2026-12-09T01:46:52.402528+00:00",
+      "source": "Read-only prefix ending after the last complete saved field zone",
+      "restore_command": "python restore_field_archives.py"
     }
-  ]
+  ],
+  "scope": "Local progress snapshot. ARC-only outputs are not downloaded; user-reported ARC plot progress is recorded separately.",
+  "local_fine_progress_plots": "diagnostics/local_fine_progress_20261208_204855"
 }

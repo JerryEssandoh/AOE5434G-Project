@@ -1,0 +1,84 @@
+{
+  "uncompressed_file": "cavity.dat",
+  "uncompressed_sha256": "b1be134dcfb6f25f5f4bd5b1e55244712ca16d108eb4d432f396d8077e46ae41",
+  "uncompressed_size_bytes": 1686916133,
+  "compressed_size_bytes": 710676126,
+  "compressed_sha256": "72722ff54ea4f7a08d1c9caca7eeb7e637de1a1050da68ee55ac4e2dcc1fae1a",
+  "parts": [
+    {
+      "file": "cavity.dat.gz.part001",
+      "sha256": "2a028052d1c6966983db950ed92c26029371e31e32560e4c2dbdab7022034c71",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part002",
+      "sha256": "a06290de51fd0386d797ab0bff317b87fc92c9604727b799a5d6d1cc5f6d068f",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part003",
+      "sha256": "2f97cd007ee90160ba0df45ee5fe07cc5390ae506cac4390aecdbcd8e18ac34f",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part004",
+      "sha256": "59cc8f4d881fde79271e0c4ed84c1cccae2ea2caaf465f046551635b577f2314",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part005",
+      "sha256": "c953d31524891a7f24fb6b143c21ff1884a65cfac90d30a71756d0832390d0f4",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part006",
+      "sha256": "ace3806884ade41cb74707a54f8ee507397613b99e3bceaa4bc0b90b3aa6b505",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part007",
+      "sha256": "4f25d63f141f8672873736f9126d100316b76429b1c568d7d4895a423edbc546",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part008",
+      "sha256": "8659f4ffc40aa8e2ca5eb3e0c4ba8758d5af59712fa02f0d85733211b3e7f667",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part009",
+      "sha256": "d039b07b5b929f7c0045c098955b2ec13204cf14ae7e44519a6cac1a0940752f",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part010",
+      "sha256": "d3a6e7845fd31fb8d39e23b735fa2292681695ed5ca7c250162278696fe9df43",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part011",
+      "sha256": "056b302210c56c4dfe0222470729a2cdbe89aa6b323567da09069ed6a283c95c",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part012",
+      "sha256": "42eeb6c642c862a75d4f08a6ef13a5fffb1001f477b31d9681999080f66ccbdf",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part013",
+      "sha256": "6f05d836577851b4693c9f2d51da66a898045d99168dbddaa68f026abbdd33bc",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part014",
+      "sha256": "350d233e9aeef219e96290c94a1c4f9e3c1fbb875391bb0e85af3a63e2b5849f",
+      "size_bytes": 29101726
+    }
+  ],
+  "last_complete_zone_iteration": 61500,
+  "observed_raw_size_bytes": 1700458684,
+  "captured_utc": "2026-12-09T01:46:52.402528+00:00",
+  "source": "Read-only prefix ending after the last complete saved field zone",
+  "restore_command": "python restore_field_archives.py"
+}

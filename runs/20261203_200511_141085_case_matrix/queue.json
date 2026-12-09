@@ -1,5 +1,5 @@
 {
-  "status": "running",
+  "status": "finished",
   "created_utc": "2026-12-04T01:05:11.141892+00:00",
   "new_case_iteration_cap": 30000,
   "convergence_tolerance": 1e-08,
@@ -325,7 +325,7 @@
         "Cx": 0.01,
         "Cy": 0.01
       },
-      "status": "running_parallel",
+      "status": "stopped_by_user",
       "input_solver": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case08.py",
       "reuse_existing": true,
       "started_utc": "2026-12-05T13:33:26.553328+00:00",
@@ -342,7 +342,11 @@
           "exit_code": 0
         }
       ],
-      "continue_until": 200000
+      "continue_until": 200000,
+      "convergence": "stopped_by_user",
+      "final_iteration": 124500,
+      "last_recorded_iteration": 124850,
+      "ended_utc": "2026-12-08T01:29:53.897203+00:00"
     },
     {
       "id": 12,
@@ -357,7 +361,7 @@
         "Cx": 0.01,
         "Cy": 0.01
       },
-      "status": "running_parallel",
+      "status": "stopped_by_user",
       "input_solver": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case12.py",
       "reuse_existing": true,
       "started_utc": "2026-12-05T17:14:41.113616+00:00",
@@ -376,7 +380,11 @@
           "new_target": 200000,
           "requested_utc": "2026-12-07T02:01:36.606259+00:00"
         }
-      ]
+      ],
+      "convergence": "stopped_by_user",
+      "final_iteration": 133500,
+      "last_recorded_iteration": 133500,
+      "ended_utc": "2026-12-08T07:27:13.737049+00:00"
     },
     {
       "id": 13,
@@ -391,7 +399,7 @@
         "Cx": 0.01,
         "Cy": 0.01
       },
-      "status": "running_parallel",
+      "status": "finished_existing",
       "input_solver": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case13.py",
       "reuse_existing": true,
       "started_utc": "2026-12-05T19:30:44.613274+00:00",
@@ -410,7 +418,11 @@
           "new_target": 200000,
           "requested_utc": "2026-12-07T02:01:36.606271+00:00"
         }
-      ]
+      ],
+      "convergence": "iteration_limit",
+      "exit_code": 0,
+      "final_iteration": 200000,
+      "ended_utc": "2026-12-08T13:16:58.244330+00:00"
     },
     {
       "id": 14,
@@ -431,7 +443,7 @@
         "Cx": 0.01,
         "Cy": 0.01
       },
-      "status": "running_parallel",
+      "status": "finished_existing",
       "input_solver": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\inputs\\case15.py",
       "reuse_existing": true,
       "started_utc": "2026-12-05T21:45:01.853440+00:00",
@@ -450,11 +462,15 @@
           "new_target": 200000,
           "requested_utc": "2026-12-07T02:01:36.606275+00:00"
         }
-      ]
+      ],
+      "convergence": "iteration_limit",
+      "exit_code": 0,
+      "final_iteration": 200000,
+      "ended_utc": "2026-12-08T06:38:31.955603+00:00"
     }
   ],
-  "updated_utc": "2026-12-07T22:16:18.285064+00:00",
-  "worker_pid": 36628,
+  "updated_utc": "2026-12-08T13:16:58.990424+00:00",
+  "worker_pid": 41840,
   "current_case_id": null,
   "continuation_iteration_cap": 60000,
   "mode": "parallel",
@@ -464,10 +480,5 @@
     13,
     15
   ],
-  "active_case_ids": [
-    8,
-    12,
-    13,
-    15
-  ]
+  "active_case_ids": []
 }

@@ -1,0 +1,40 @@
+{
+  "status": "prepared",
+  "label": "MMS_SGS_Re10_N513",
+  "source_settings": {
+    "imax": 513,
+    "jmax": 513,
+    "nmax": 300001,
+    "iterout": 500,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "source_sha256": "0b0cd1bd01ec2673b94bc69723c5a5c7fec7d5aabc86cac21ec57e6a499b7c48",
+  "parent_solver_sha256": "2b5f93af6db77407b6daf88979aff33bc039686d3f6b81a3ff4936c8950c0bee",
+  "captured_iteration": 0,
+  "grid_cells": [
+    512,
+    512
+  ],
+  "grid_nodes": [
+    513,
+    513
+  ],
+  "note": "Fresh initial conditions. No laptop simulations started or modified."
+}

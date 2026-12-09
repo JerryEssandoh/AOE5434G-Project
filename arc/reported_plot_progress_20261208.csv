@@ -1,0 +1,7 @@
+case,mesh_nodes,iteration_reported,source
+Cavity PJ Re100,129x129,200000,User-provided ARC plot job output
+Cavity SGS Re1000,129x129,156300,User-provided ARC plot job output
+Cavity SGS Re1000,257x257,21060,User-provided ARC plot job output
+Cavity SGS Re500,129x129,156390,User-provided ARC plot job output
+Cavity SGS Re500,257x257,21010,User-provided ARC plot job output
+MMS SGS Re10,257x257,20960,User-provided ARC plot job output

@@ -1,0 +1,40 @@
+{
+  "status": "prepared",
+  "label": "Cavity_SGS_Re1000_N513",
+  "source_settings": {
+    "imax": 513,
+    "jmax": 513,
+    "nmax": 300001,
+    "iterout": 500,
+    "imms": 0,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 1000.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "source_sha256": "07daa5129bf9416fa84f29dfc4f083e73fc3126d050138213e48bd769bf97fbc",
+  "parent_solver_sha256": "f57266786c0d38a293de198df87e23e2748e3a2c7c26e4c3cf03c981c8919fff",
+  "captured_iteration": 0,
+  "grid_cells": [
+    512,
+    512
+  ],
+  "grid_nodes": [
+    513,
+    513
+  ],
+  "note": "Fresh initial conditions. No laptop simulations started or modified."
+}

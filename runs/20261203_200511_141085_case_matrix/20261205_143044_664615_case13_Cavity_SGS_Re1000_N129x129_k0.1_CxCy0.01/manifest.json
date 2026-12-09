@@ -1,7 +1,7 @@
 {
   "created_utc": "2026-12-05T19:30:44.689574+00:00",
   "label": "case13_Cavity_SGS_Re1000_N129x129_k0.1_CxCy0.01",
-  "status": "running",
+  "status": "finished",
   "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261203_200511_141085_case_matrix\\20261205_143044_664615_case13_Cavity_SGS_Re1000_N129x129_k0.1_CxCy0.01\\solver.continue-to-200000.py",
   "source_sha256": "c42637601836ba81d080d97af5c830a465414b5cd7707fbe0751ed5eb92702bd",
   "original_source_sha256": "4173a67860ca78acdf191bd30d392f14606f00247c3de44d1708e2b7b7076f98",
@@ -46,8 +46,11 @@
     "-u",
     "solver.continue-to-200000.py"
   ],
-  "convergence": "unknown",
+  "convergence": "iteration_limit",
   "output_mode": "Append original history.dat and cavity.dat in place",
   "checkpoint_write_mode": "Write restart.pending.out, flush/fsync, then replace restart.out with retry",
-  "solver_pid": 35088
+  "solver_pid": 35088,
+  "ended_utc": "2026-12-08T13:16:58.244330+00:00",
+  "exit_code": 0,
+  "plot_exit_code": 0
 }

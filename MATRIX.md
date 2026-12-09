@@ -84,3 +84,19 @@ existing folders. Case 08 was left running while the other three resumed their
 saved checkpoints. `parallel_matrix.py` monitors these independent solvers;
 `queue.json` records `mode: parallel` and `active_case_ids`. Its controller log
 is `parallel-controller.log`. The earlier sequential ordering is historical.
+
+Case 08 was subsequently stopped at user request. Its history ends at 124850,
+with a checkpoint at 124500; cases 12, 13 and 15 continue independently.
+
+## New 257x257 runs
+
+The user requested and confirmed two fresh 257x257 SGS cavity runs, at Re=500
+and Re=1000, capped at 300000 total iterations each. These run alongside the
+existing 129x129 cases. CFL=0.5, kappa=0.1, and Cx=Cy=0.01 are retained;
+initialization is fresh (`irstr=0`) with the same boundary conditions and
+pressure rescaling. They retain the safer temporary checkpoint replacement.
+
+Their batch is `runs/20261207_204713_471683_Cavity_SGS_N257_Re500_Re1000`.
+Each has its own timestamped case directory, history, fields, checkpoint,
+manifest, logs and residual plot. `request.json` records the source provenance
+and launcher PIDs. These two runs are independent of the matrix controller.

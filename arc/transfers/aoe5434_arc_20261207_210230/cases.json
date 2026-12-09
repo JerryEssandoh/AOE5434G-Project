@@ -1,0 +1,38 @@
+[
+  {
+    "folder": "cases/MMS_SGS_Re10_N257",
+    "label": "MMS_SGS_Re10_N257",
+    "checkpoint_iteration": 1,
+    "target_iteration": 300000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re500_N257",
+    "label": "Cavity_SGS_Re500_N257",
+    "checkpoint_iteration": 500,
+    "target_iteration": 300000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re1000_N257",
+    "label": "Cavity_SGS_Re1000_N257",
+    "checkpoint_iteration": 500,
+    "target_iteration": 300000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re500_N129",
+    "label": "Cavity_SGS_Re500_N129",
+    "checkpoint_iteration": 75500,
+    "target_iteration": 200000
+  },
+  {
+    "folder": "cases/Cavity_SGS_Re1000_N129",
+    "label": "Cavity_SGS_Re1000_N129",
+    "checkpoint_iteration": 75500,
+    "target_iteration": 200000
+  },
+  {
+    "folder": "cases/Cavity_PJ_Re100_N129",
+    "label": "Cavity_PJ_Re100_N129",
+    "checkpoint_iteration": 112500,
+    "target_iteration": 200000
+  }
+]

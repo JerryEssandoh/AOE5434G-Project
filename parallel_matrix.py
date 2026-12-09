@@ -93,7 +93,9 @@ def run():
                     case = Path(entry['case_folder'])
                     manifest = load_manifest(case / 'manifest.json')
                     if manifest['status'] in ('finished', 'failed', 'interrupted'):
-                        entry.update(status='finished_existing' if manifest['status'] == 'finished' else 'failed',
+                        outcome_status = ('stopped_by_user' if manifest.get('stopped_by_user') else
+                                          'finished_existing' if manifest['status'] == 'finished' else 'failed')
+                        entry.update(status=outcome_status,
                                      convergence=manifest.get('convergence'), exit_code=manifest.get('exit_code'),
                                      final_iteration=checkpoint_iteration(case), ended_utc=manifest.get('ended_utc'))
                         continue

@@ -1,0 +1,29 @@
+{
+  "uncompressed_file": "cavity.dat",
+  "uncompressed_sha256": "e8177ce061f599ebd06eb950ecbd8ee4a3dff7efa2da9e8b1be3c252c224345a",
+  "uncompressed_size_bytes": 399091722,
+  "compressed_size_bytes": 149086743,
+  "compressed_sha256": "ec9e5c9f34b9e496437ac9f411668db989f90266b3dfbaf157ddd464f7a5c086",
+  "parts": [
+    {
+      "file": "cavity.dat.gz.part001",
+      "sha256": "6a70647de609a9873f83b684f97837173772e07aced85875cbe72e75179fb769",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part002",
+      "sha256": "e84212e3e9acda0389bcaa755b7d59e4e93f048683dc97730046bbb6a7b07e27",
+      "size_bytes": 52428800
+    },
+    {
+      "file": "cavity.dat.gz.part003",
+      "sha256": "ad8cfbb9e279585713b0fcae198f8be4e18a0508c3c22e93a098ef48223a53b1",
+      "size_bytes": 44229143
+    }
+  ],
+  "last_complete_zone_iteration": 133000,
+  "observed_raw_size_bytes": 400576065,
+  "captured_utc": "2026-12-09T01:40:45.102561+00:00",
+  "source": "Read-only prefix ending after the last complete saved field zone",
+  "restore_command": "python restore_field_archives.py"
+}

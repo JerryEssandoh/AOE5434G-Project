@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-12-08T01:52:46.532599+00:00",
+  "label": "MMS_SGS_Re10_N257x257_k0.1_CxCy0.01",
+  "status": "running",
+  "source_path": "C:\\Users\\tanis\\Projects\\AOE5434G-Project\\runs\\20261207_205246_419511_MMS_SGS_Re10_N257\\mms_Re10_N257.input.py",
+  "source_sha256": "2b5f93af6db77407b6daf88979aff33bc039686d3f6b81a3ff4936c8950c0bee",
+  "original_source_sha256": "2b5f93af6db77407b6daf88979aff33bc039686d3f6b81a3ff4936c8950c0bee",
+  "input_overrides": {
+    "nmax": 300001
+  },
+  "restart": null,
+  "source_settings": {
+    "imax": 257,
+    "jmax": 257,
+    "nmax": 300001,
+    "iterout": 500,
+    "imms": 1,
+    "isgs": 1,
+    "irstr": 0,
+    "cfl": 0.5,
+    "Cx": 0.01,
+    "Cy": 0.01,
+    "toler": 1e-08,
+    "rkappa": 0.1,
+    "Re": 10.0,
+    "pinf": 0.801333844662,
+    "uinf": 1.0,
+    "rho": 1.0,
+    "xmin": 0.0,
+    "xmax": 0.05,
+    "ymin": 0.0,
+    "ymax": 0.05,
+    "Cx2": 0.0,
+    "Cy2": 0.0
+  },
+  "git_commit": "cd72442395fa6de1ef59a9b167bea2235b53679d",
+  "python_executable": "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-12-08T01:52:46.557804+00:00",
+  "command": [
+    "C:\\Users\\tanis\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-u",
+    "mms_Re10_N257.input.py"
+  ]
+}
