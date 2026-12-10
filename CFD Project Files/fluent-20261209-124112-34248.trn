@@ -1,0 +1,157 @@
+Auto-Transcript Start Time:  12:41:12, 09 Dec 2026 Eastern Standard Time 
+Current Directory: "D:\jerem\CFD Project FIles"
+
+              Welcome to ANSYS Fluent 2026 R1
+
+              Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Feb  2 2026 16:27:16 EST  Build Id: 10262  
+ 
+Connected License Server List:	<Non FlexNet Publisher License Server (FNPLS)>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "LAPTOP-AAN4B67O" (win64).
+Host waiting for connection from Node 0 at 127.0.0.1:61353 
+
+Node 0 connecting to the Host ... connection established.
+
+-----------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    CPU Model Name                   
+-----------------------------------------------------------------------------------
+n0    LAPTOP-AAN4B67O  1/12  Windows-x64  32356  Intel(R) Core(TM) i7-10750H      
+host  LAPTOP-AAN4B67O        Windows-x64  33740  Intel(R) Core(TM) i7-10750H      
+
+MPI Option Selected: intel
+-----------------------------------------------------------------------------------
+
+Cleanup script file is D:\\jerem\\CFD Project FIles\\cleanup-fluent-LAPTOP-AAN4B67O-33740.bat
+
+LAPTOP-AAN4B67O is already loaded (24.1306).                       Process affinity not being set.
+
+Graphics driver currently in use: dx11
+
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+> (cx-gui-do cx-activate-item "Key Behavioral Changes*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list ))
+(cx-gui-do cx-activate-item "MenuBar*ReadSubMenu*Mesh...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "FLUENT.cavity.41x41.grid.cas") "All Files (*)")
+Reading "D:/jerem/CFD Project FIles/FLUENT.cavity.41x41.grid.cas"...
+Buffering for file scan...
+
+    1681 nodes.
+    1600 quadrilateral cells, zone  2.
+    3120 2D interior faces, zone  3.
+     120 2D wall faces, zone  4.
+      40 2D wall faces, zone  5.
+
+Building...
+     mesh
+     materials,
+     interface,
+     domains,
+     zones,
+	bndcond_23-5
+	wall-4
+	interior-3
+	fluid
+     parallel,
+The automatic selection for flux type has changed to Rhie-Chow: momentum based.
+
+Done.
+(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton2(Display)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Domain)*Table1*PushButton1(Adapt)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Domain)*Table1*Table3(Adapt)*Table1*PushButton1(Manual)")
+(cx-gui-do cx-activate-item "Manual Mesh Adaption*PanelButtons*PushButton2(Close)")
+/file/write-settings my_setup.set
+
+Writing Settings file "my_setup.set"...
+	writing rp variables ... Done.
+	writing domain variables ... Done.
+	writing fluid (type fluid) (mixture) ... Done.
+	writing interior-3 (type interior) (mixture) ... Done.
+	writing wall-4 (type wall) (mixture) ... Done.
+	writing bndcond_23-5 (type wall) (mixture) ... Done.
+	writing zones map name-id ... Done.
+
+> (cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton1(Scale)")
+(cx-gui-do cx-activate-item "Scale Mesh*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton3(Check)")
+
+ Domain Extents:
+   x-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+   y-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+ Volume statistics:
+   minimum volume (m3): 1.562500e-06
+   maximum volume (m3): 1.562500e-06
+     total volume (m3): 2.500000e-03
+ Face area statistics:
+   minimum face area (m2): 1.250000e-03
+   maximum face area (m2): 1.250000e-03
+ Checking mesh................................
+ Done.
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton2(Display)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton2(Display)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+(cx-use-window-id 51)
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-activate-item "NavigationPane*Frame2*Table1*List_Tree2")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Setup|Boundary Conditions"))
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 0))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton2(Parameters)")
+(cx-gui-do cx-activate-item "Parameters*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 1))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 0))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 2))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 1))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 0))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton3(Display Mesh)")
+(cx-gui-do cx-set-list-selections "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)" '( 0 2))
+(cx-gui-do cx-activate-item "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)")
+(cx-gui-do cx-set-list-selections "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)" '( 2))
+(cx-gui-do cx-activate-item "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton4(Colors)")
+(cx-gui-do cx-activate-item "Mesh Colors*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-selections "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)" '( 0 2))
+(cx-gui-do cx-activate-item "Mesh Display*Table1*Frame3*Frame1*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton4(Colors)")
+(cx-gui-do cx-set-list-selections "Mesh Colors*Table2*List2(Colors)" '( 13))
+(cx-gui-do cx-activate-item "Mesh Colors*Table2*List2(Colors)")
+(cx-gui-do cx-activate-item "Mesh Colors*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+/exit y
+(cx-gui-do cx-activate-item "Question*OK")
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Auto-Transcript Stop Time:  14:38:45, 09 Dec 2026 Eastern Standard Time 
+Total Transcript Time: 1 Hour 57 Minute 32 Second.

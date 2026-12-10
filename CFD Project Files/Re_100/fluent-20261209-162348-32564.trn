@@ -1,0 +1,1133 @@
+Auto-Transcript Start Time:  16:23:48, 09 Dec 2026 Eastern Standard Time 
+Current Directory: "D:\jerem\CFD Project FIles\Re_100"
+
+              Welcome to ANSYS Fluent 2026 R1
+
+              Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Feb  2 2026 16:27:16 EST  Build Id: 10262  
+ 
+Connected License Server List:	<Non FlexNet Publisher License Server (FNPLS)>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "LAPTOP-AAN4B67O" (win64).
+Host waiting for connection from Node 0 at 127.0.0.1:64334 
+
+Node 0 connecting to the Host ... connection established.
+
+-----------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    CPU Model Name                   
+-----------------------------------------------------------------------------------
+n0    LAPTOP-AAN4B67O  1/12  Windows-x64  28372  Intel(R) Core(TM) i7-10750H      
+host  LAPTOP-AAN4B67O        Windows-x64  26648  Intel(R) Core(TM) i7-10750H      
+
+MPI Option Selected: intel
+-----------------------------------------------------------------------------------
+
+Cleanup script file is D:\\jerem\\CFD Project FIles\\Re_100\\cleanup-fluent-LAPTOP-AAN4B67O-26648.bat
+Multicore SMT processors detected. Processor affinity set!
+
+Graphics driver currently in use: dx11
+
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+> (cx-gui-do cx-activate-item "Key Behavioral Changes*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "MenuBar*ReadSubMenu*Case...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "D:/jerem/CFD Project FIles/grid_33x33.cas.gz") "All Files (*)")
+Reading "\"| gunzip -cd \\"D:/jerem/CFD Project FIles/grid_33x33.cas.gz\\"\""...
+Buffering for file scan...
+
+
+
+    1024 quadrilateral cells, zone 20, binary.
+    1984 2D interior faces, zone 21, binary.
+      96 2D wall faces, zone  4, binary.
+      32 2D wall faces, zone  5, binary.
+    1089 nodes, binary.
+1089 node flags, binary.
+
+Building...
+     mesh
+     materials,
+     interface,
+     domains,
+	mixture
+     zones,
+	bndcond_23-5
+	wall-4
+	interior-fff_surface
+	fff_surface
+     parallel,
+Done.
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton2(Display)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton3(Check)")
+
+ Domain Extents:
+   x-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+   y-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+ Volume statistics:
+   minimum volume (m3): 2.441406e-06
+   maximum volume (m3): 2.441406e-06
+     total volume (m3): 2.500000e-03
+ Face area statistics:
+   minimum face area (m2): 1.562500e-03
+   maximum face area (m2): 1.562500e-03
+ Checking mesh................................
+ Done.
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Physics)*Table1*Table3(Models)*PushButton4(Viscous)")
+(cx-gui-do cx-set-toggle-button2 "Viscous Model*Table1*ToggleBox1(Model)*Laminar" #t)
+(cx-gui-do cx-activate-item "Viscous Model*Table1*ToggleBox1(Model)*Laminar")
+(cx-gui-do cx-activate-item "Viscous Model*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Physics)*Table1*Table3(Materials)*PushButton1(Create/Edit)")
+(cx-gui-do cx-set-real-entry-list "Create/Edit Materials*RealEntry10" '( 1))
+(cx-gui-do cx-set-real-entry-list "Create/Edit Materials*RealEntry16" '( 0.0005))
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton3(Change/Create)")
+(cx-gui-do cx-activate-item "Create/Edit Materials*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Physics)*Table1*Table3(Zones)*PushButton2(Boundaries)")
+(cx-gui-do cx-set-list-selections "Boundary Conditions*Table1*List2(Zone)" '( 0))
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*List2(Zone)")
+(cx-gui-do cx-activate-item "Boundary Conditions*Table1*Table3*Table4*ButtonBox1*PushButton1(Edit)")
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 1)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 2)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 3)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 4)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 5)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 6)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 7)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 8)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 9)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 10)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 1)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 2)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 3)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 4)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 5)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 6)
+(cx-gui-do cx-activate-tab-index "Wall*Frame4*Frame8(Wall Film)*Frame1*Frame2" 0)
+(cx-gui-do cx-enable-apply-button "Wall")
+(cx-gui-do cx-set-toggle-button2 "Wall*Frame4*Frame1(Momentum)*Table1*Frame1*Frame1*Table1*ToggleBox1(Wall Motion)*Moving Wall" #t)
+(cx-gui-do cx-activate-item "Wall*Frame4*Frame1(Momentum)*Table1*Frame1*Frame1*Table1*ToggleBox1(Wall Motion)*Moving Wall")
+(cx-gui-do cx-set-expression-entry "Wall*Frame4*Frame1(Momentum)*Table1*Frame1*Frame1*Table1*Table2(Motion)*Table2*Table1*ExpressionEntry1(Speed)" '("1" . 0))
+(cx-gui-do cx-set-toggle-button2 "Wall*Frame4*Frame1(Momentum)*Table1*Frame1*Frame1*Table1*Table2(Motion)*Table1*ToggleBox1*Absolute" #t)
+(cx-gui-do cx-activate-item "Wall*Frame4*Frame1(Momentum)*Table1*Frame1*Frame1*Table1*Table2(Motion)*Table1*ToggleBox1*Absolute")
+(cx-gui-do cx-activate-item "Wall*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Wall*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Solution)*PushButton1(Methods)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Initialization)*PushButton6(Initialize)")
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has no inlets & no outlets 
+-Case will be initialized with constant parameters
+
+Hybrid initialization is done.
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Reports)*PushButton1(Residuals)")
+(cx-gui-do cx-set-real-entry-list "Residual Monitors*Table1*Table2*Table1*Table1(Equations)*RealEntry11" '( 1e-08))
+(cx-gui-do cx-set-real-entry-list "Residual Monitors*Table1*Table2*Table1*Table1(Equations)*RealEntry17" '( 1e-08))
+(cx-gui-do cx-set-real-entry-list "Residual Monitors*Table1*Table2*Table1*Table1(Equations)*RealEntry23" '( 1e-08))
+(cx-gui-do cx-set-toggle-button2 "Residual Monitors*Table1*Table2*CheckButton3(Show Advanced Options)" #t)
+(cx-gui-do cx-activate-item "Residual Monitors*Table1*Table2*CheckButton3(Show Advanced Options)")
+(cx-gui-do cx-set-toggle-button2 "Residual Monitors*Table1*Table2*Table4*Table1*Table1(Residual Values)*Table1*CheckButton1(Normalize)" #t)
+(cx-gui-do cx-activate-item "Residual Monitors*Table1*Table2*Table4*Table1*Table1(Residual Values)*Table1*CheckButton1(Normalize)")
+(cx-gui-do cx-activate-item "Residual Monitors*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*PushButton1(Run Calculation)")
+(cx-gui-do cx-set-integer-entry "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Run Calculation)*Table6*IntegerEntry16(No  of Iterations)" 1000)
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Run Calculation)*Table6*IntegerEntry16(No  of Iterations)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Solution)*Table1*Table3(Run Calculation)*PushButton9(Calculate)")
+
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+!    1 residual normalization factors changed (continuity x-velocity y-velocity)
+!    1 residual normalization factors changed (continuity x-velocity y-velocity)
+     1  1.0000e+00  1.0000e+00  1.0000e+00  0:08:33  999
+!    2 residual normalization factors changed (continuity x-velocity y-velocity)
+!    2 residual normalization factors changed (continuity x-velocity y-velocity)
+     2  1.0000e+00  1.0000e+00  1.0000e+00  0:07:53  998
+     3  7.5338e-01  4.1104e-01  6.4943e-01  0:06:24  997
+     4  5.2330e-01  2.2143e-01  4.4088e-01  0:05:13  996
+     5  3.9921e-01  1.4505e-01  3.1405e-01  0:04:16  995
+     6  3.0669e-01  1.0472e-01  2.4278e-01  0:03:30  994
+     7  2.4556e-01  8.1523e-02  1.9761e-01  0:02:53  993
+     8  1.9532e-01  6.5296e-02  1.6511e-01  0:03:32  992
+     9  1.6117e-01  5.4214e-02  1.4124e-01  0:02:56  991
+    10  1.3697e-01  4.6366e-02  1.2483e-01  0:02:26  990
+    11  1.1328e-01  4.0050e-02  1.1071e-01  0:02:03  989
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    12  9.9611e-02  3.5181e-02  1.0035e-01  0:01:44  988
+    13  9.2647e-02  3.1338e-02  9.1762e-02  0:01:30  987
+    14  8.6874e-02  2.8132e-02  8.4320e-02  0:01:17  986
+    15  8.5630e-02  2.5456e-02  7.7990e-02  0:01:06  985
+    16  8.5039e-02  2.3197e-02  7.2606e-02  0:00:58  984
+    17  7.7302e-02  2.1296e-02  6.7771e-02  0:00:51  983
+    18  7.0570e-02  1.9584e-02  6.3778e-02  0:00:46  982
+    19  6.3902e-02  1.8152e-02  6.0000e-02  0:00:42  981
+    20  5.9591e-02  1.6892e-02  5.6708e-02  0:00:39  980
+    21  6.0971e-02  1.5784e-02  5.3731e-02  0:00:36  979
+    22  5.7352e-02  1.4782e-02  5.1060e-02  0:00:34  978
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    23  5.5981e-02  1.3902e-02  4.8593e-02  0:00:32  977
+    24  5.4358e-02  1.3099e-02  4.6300e-02  0:00:31  976
+    25  5.2508e-02  1.2368e-02  4.4302e-02  0:00:31  975
+    26  5.1322e-02  1.1704e-02  4.2307e-02  0:00:30  974
+    27  4.9741e-02  1.1113e-02  4.0546e-02  0:00:28  973
+    28  5.0174e-02  1.0566e-02  3.8846e-02  0:00:28  972
+    29  4.8245e-02  1.0054e-02  3.7255e-02  0:00:29  971
+    30  4.5065e-02  9.5937e-03  3.5757e-02  0:00:29  970
+    31  4.5219e-02  9.1665e-03  3.4330e-02  0:00:29  969
+    32  4.2319e-02  8.7638e-03  3.3032e-02  0:00:28  968
+    33  4.0057e-02  8.4102e-03  3.1815e-02  0:00:28  967
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    34  3.8465e-02  8.0776e-03  3.0638e-02  0:00:27  966
+    35  3.8222e-02  7.7540e-03  2.9541e-02  0:00:26  965
+    36  3.6865e-02  7.4610e-03  2.8534e-02  0:00:26  964
+    37  3.4601e-02  7.1867e-03  2.7482e-02  0:00:26  963
+    38  3.2869e-02  6.9164e-03  2.6590e-02  0:00:25  962
+    39  3.2885e-02  6.6789e-03  2.5656e-02  0:00:25  961
+    40  3.1080e-02  6.4539e-03  2.4842e-02  0:00:24  960
+    41  2.9533e-02  6.2280e-03  2.4064e-02  0:00:24  959
+    42  2.8485e-02  6.0222e-03  2.3278e-02  0:00:25  958
+    43  2.8242e-02  5.8307e-03  2.2486e-02  0:00:25  957
+    44  2.7913e-02  5.6398e-03  2.1832e-02  0:00:24  956
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    45  2.7275e-02  5.4616e-03  2.1150e-02  0:00:24  955
+    46  2.6186e-02  5.2930e-03  2.0515e-02  0:00:25  954
+    47  2.4577e-02  5.1356e-03  1.9878e-02  0:00:25  953
+    48  2.3007e-02  4.9749e-03  1.9325e-02  0:00:25  952
+    49  2.1815e-02  4.8324e-03  1.8737e-02  0:00:25  951
+    50  2.0346e-02  4.6842e-03  1.8237e-02  0:00:25  950
+    51  2.1345e-02  4.5556e-03  1.7682e-02  0:00:25  949
+    52  2.1037e-02  4.4282e-03  1.7180e-02  0:00:25  948
+    53  2.0431e-02  4.2970e-03  1.6722e-02  0:00:26  947
+    54  1.9495e-02  4.1855e-03  1.6239e-02  0:00:26  946
+    55  1.8840e-02  4.0672e-03  1.5795e-02  0:00:25  945
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    56  1.8743e-02  3.9542e-03  1.5384e-02  0:00:26  944
+    57  1.8719e-02  3.8486e-03  1.4988e-02  0:00:25  943
+    58  1.8289e-02  3.7474e-03  1.4579e-02  0:00:25  942
+    59  1.7754e-02  3.6534e-03  1.4182e-02  0:00:25  941
+    60  1.7198e-02  3.5564e-03  1.3799e-02  0:00:24  940
+    61  1.6594e-02  3.4640e-03  1.3457e-02  0:00:24  939
+    62  1.6037e-02  3.3760e-03  1.3133e-02  0:00:24  938
+    63  1.5799e-02  3.2900e-03  1.2797e-02  0:00:25  937
+    64  1.5714e-02  3.2090e-03  1.2447e-02  0:00:25  936
+    65  1.4888e-02  3.1262e-03  1.2151e-02  0:00:24  935
+    66  1.4221e-02  3.0470e-03  1.1853e-02  0:00:24  934
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    67  1.3937e-02  2.9716e-03  1.1560e-02  0:00:25  933
+    68  1.3523e-02  2.8972e-03  1.1290e-02  0:00:24  932
+    69  1.3321e-02  2.8260e-03  1.1006e-02  0:00:24  931
+    70  1.2990e-02  2.7560e-03  1.0742e-02  0:00:24  930
+    71  1.2633e-02  2.6872e-03  1.0483e-02  0:00:25  929
+    72  1.2333e-02  2.6198e-03  1.0235e-02  0:00:26  928
+    73  1.2047e-02  2.5559e-03  9.9863e-03  0:00:26  927
+    74  1.1716e-02  2.4957e-03  9.7498e-03  0:00:26  926
+    75  1.1287e-02  2.4382e-03  9.5102e-03  0:00:26  925
+    76  1.1151e-02  2.3806e-03  9.2892e-03  0:00:26  924
+    77  1.1017e-02  2.3238e-03  9.0752e-03  0:00:25  923
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    78  1.0823e-02  2.2684e-03  8.8609e-03  0:00:25  922
+    79  1.0525e-02  2.2138e-03  8.6566e-03  0:00:25  921
+    80  1.0270e-02  2.1608e-03  8.4644e-03  0:00:24  920
+    81  9.9729e-03  2.1108e-03  8.2671e-03  0:00:25  919
+    82  9.7075e-03  2.0620e-03  8.0748e-03  0:00:24  918
+    83  9.4434e-03  2.0140e-03  7.8889e-03  0:00:24  917
+    84  9.1524e-03  1.9663e-03  7.7105e-03  0:00:24  916
+    85  8.8976e-03  1.9204e-03  7.5359e-03  0:00:24  915
+    86  8.6378e-03  1.8757e-03  7.3649e-03  0:00:24  914
+    87  8.4136e-03  1.8325e-03  7.1944e-03  0:00:24  913
+    88  8.1932e-03  1.7884e-03  7.0340e-03  0:00:24  912
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+    89  7.9028e-03  1.7473e-03  6.8788e-03  0:00:24  911
+    90  7.7507e-03  1.7072e-03  6.7168e-03  0:00:24  910
+    91  7.6585e-03  1.6674e-03  6.5635e-03  0:00:24  909
+    92  7.5845e-03  1.6289e-03  6.4149e-03  0:00:25  908
+    93  7.4747e-03  1.5924e-03  6.2668e-03  0:00:25  907
+    94  7.3849e-03  1.5550e-03  6.1275e-03  0:00:24  906
+    95  7.2679e-03  1.5186e-03  5.9909e-03  0:00:24  905
+    96  7.1429e-03  1.4834e-03  5.8545e-03  0:00:24  904
+    97  6.9839e-03  1.4479e-03  5.7282e-03  0:00:23  903
+    98  6.7259e-03  1.4153e-03  5.5964e-03  0:00:23  902
+    99  6.5061e-03  1.3828e-03  5.4714e-03  0:00:24  901
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   100  6.3212e-03  1.3508e-03  5.3478e-03  0:00:23  900
+   101  6.1584e-03  1.3195e-03  5.2277e-03  0:00:24  899
+   102  6.0540e-03  1.2887e-03  5.1126e-03  0:00:24  898
+   103  5.9326e-03  1.2586e-03  4.9965e-03  0:00:24  897
+   104  5.7609e-03  1.2298e-03  4.8843e-03  0:00:24  896
+   105  5.5930e-03  1.2016e-03  4.7750e-03  0:00:24  895
+   106  5.4334e-03  1.1741e-03  4.6691e-03  0:00:23  894
+   107  5.2875e-03  1.1472e-03  4.5626e-03  0:00:23  893
+   108  5.2177e-03  1.1207e-03  4.4605e-03  0:00:23  892
+   109  5.1724e-03  1.0947e-03  4.3622e-03  0:00:23  891
+   110  5.0896e-03  1.0696e-03  4.2638e-03  0:00:23  890
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   111  4.9558e-03  1.0452e-03  4.1659e-03  0:00:23  889
+   112  4.8701e-03  1.0212e-03  4.0728e-03  0:00:23  888
+   113  4.7906e-03  9.9772e-04  3.9819e-03  0:00:23  887
+   114  4.7557e-03  9.7453e-04  3.8971e-03  0:00:24  886
+   115  4.6314e-03  9.5243e-04  3.8080e-03  0:00:24  885
+   116  4.5383e-03  9.3082e-04  3.7205e-03  0:00:24  884
+   117  4.5040e-03  9.0956e-04  3.6360e-03  0:00:24  883
+   118  4.4915e-03  8.8872e-04  3.5542e-03  0:00:24  882
+   119  4.4725e-03  8.6835e-04  3.4744e-03  0:00:24  881
+   120  4.4297e-03  8.4893e-04  3.3931e-03  0:00:24  880
+   121  4.3650e-03  8.2918e-04  3.3181e-03  0:00:23  879
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   122  4.2450e-03  8.0974e-04  3.2468e-03  0:00:23  878
+   123  4.1424e-03  7.9134e-04  3.1735e-03  0:00:24  877
+   124  4.0651e-03  7.7336e-04  3.1013e-03  0:00:23  876
+   125  3.9108e-03  7.5611e-04  3.0285e-03  0:00:23  875
+   126  3.7792e-03  7.3859e-04  2.9618e-03  0:00:22  874
+   127  3.6811e-03  7.2132e-04  2.8984e-03  0:00:22  873
+   128  3.5632e-03  7.0520e-04  2.8320e-03  0:00:22  872
+   129  3.4589e-03  6.8934e-04  2.7671e-03  0:01:21  871
+   130  3.3686e-03  6.7369e-04  2.7043e-03  0:01:09  870
+   131  3.2775e-03  6.5849e-04  2.6423e-03  0:01:00  869
+   132  3.2005e-03  6.4340e-04  2.5829e-03  0:00:53  868
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   133  3.1151e-03  6.2859e-04  2.5254e-03  0:00:47  867
+   134  3.0280e-03  6.1444e-04  2.4677e-03  0:00:42  866
+   135  2.9780e-03  6.0044e-04  2.4113e-03  0:00:38  865
+   136  2.9409e-03  5.8665e-04  2.3574e-03  0:00:35  864
+   137  2.9002e-03  5.7323e-04  2.3045e-03  0:00:32  863
+   138  2.8544e-03  5.6017e-04  2.2525e-03  0:00:30  862
+   139  2.7888e-03  5.4740e-04  2.2016e-03  0:00:28  861
+   140  2.7179e-03  5.3493e-04  2.1518e-03  0:00:27  860
+   141  2.6683e-03  5.2273e-04  2.1031e-03  0:00:26  859
+   142  2.6094e-03  5.1080e-04  2.0555e-03  0:00:26  858
+   143  2.5359e-03  4.9915e-04  2.0090e-03  0:00:25  857
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   144  2.4681e-03  4.8776e-04  1.9635e-03  0:00:25  856
+   145  2.3983e-03  4.7662e-04  1.9190e-03  0:00:25  855
+   146  2.3406e-03  4.6543e-04  1.8773e-03  0:00:25  854
+   147  2.2761e-03  4.5496e-04  1.8339e-03  0:00:24  853
+   148  2.2429e-03  4.4471e-04  1.7916e-03  0:00:24  852
+   149  2.2147e-03  4.3459e-04  1.7509e-03  0:00:23  851
+   150  2.1861e-03  4.2467e-04  1.7112e-03  0:00:23  850
+   151  2.1326e-03  4.1497e-04  1.6725e-03  0:00:23  849
+   152  2.0689e-03  4.0551e-04  1.6346e-03  0:00:23  848
+   153  2.0185e-03  3.9628e-04  1.5976e-03  0:00:22  847
+   154  1.9840e-03  3.8726e-04  1.5614e-03  0:00:22  846
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   155  1.9214e-03  3.7844e-04  1.5259e-03  0:00:21  845
+   156  1.8829e-03  3.6982e-04  1.4915e-03  0:00:22  844
+   157  1.8476e-03  3.6141e-04  1.4576e-03  0:00:22  843
+   158  1.8098e-03  3.5319e-04  1.4245e-03  0:00:22  842
+   159  1.7700e-03  3.4525e-04  1.3917e-03  0:00:23  841
+   160  1.7318e-03  3.3735e-04  1.3603e-03  0:00:22  840
+   161  1.6931e-03  3.2961e-04  1.3296e-03  0:00:22  839
+   162  1.6541e-03  3.2208e-04  1.2995e-03  0:00:22  838
+   163  1.5976e-03  3.1475e-04  1.2701e-03  0:00:23  837
+   164  1.5588e-03  3.0751e-04  1.2416e-03  0:00:23  836
+   165  1.5160e-03  3.0074e-04  1.2121e-03  0:00:23  835
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   166  1.4833e-03  2.9371e-04  1.1855e-03  0:00:23  834
+   167  1.4500e-03  2.8701e-04  1.1587e-03  0:00:22  833
+   168  1.4174e-03  2.8049e-04  1.1323e-03  0:00:23  832
+   169  1.3854e-03  2.7411e-04  1.1066e-03  0:00:23  831
+   170  1.3514e-03  2.6782e-04  1.0815e-03  0:00:22  830
+   171  1.3203e-03  2.6174e-04  1.0569e-03  0:00:23  829
+   172  1.2906e-03  2.5578e-04  1.0329e-03  0:00:22  828
+   173  1.2610e-03  2.4996e-04  1.0094e-03  0:00:22  827
+   174  1.2317e-03  2.4426e-04  9.8650e-04  0:00:22  826
+   175  1.2030e-03  2.3870e-04  9.6410e-04  0:00:22  825
+   176  1.1778e-03  2.3326e-04  9.4219e-04  0:00:22  824
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   177  1.1578e-03  2.2795e-04  9.2079e-04  0:00:21  823
+   178  1.1329e-03  2.2290e-04  8.9893e-04  0:00:21  822
+   179  1.1091e-03  2.1770e-04  8.7902e-04  0:00:21  821
+   180  1.0870e-03  2.1268e-04  8.5938e-04  0:00:22  820
+   181  1.0645e-03  2.0782e-04  8.3992e-04  0:00:25  819
+   182  1.0422e-03  2.0309e-04  8.2082e-04  0:00:27  818
+   183  1.0202e-03  1.9846e-04  8.0216e-04  0:00:29  817
+   184  9.9823e-04  1.9394e-04  7.8394e-04  0:00:29  816
+   185  9.7623e-04  1.8952e-04  7.6613e-04  0:00:32  815
+   186  9.5418e-04  1.8520e-04  7.4873e-04  0:00:34  814
+   187  9.3263e-04  1.8098e-04  7.3171e-04  0:00:35  813
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   188  9.1404e-04  1.7679e-04  7.1552e-04  0:00:38  812
+   189  8.9278e-04  1.7281e-04  6.9901e-04  0:00:38  811
+   190  8.7198e-04  1.6890e-04  6.8297e-04  0:00:40  810
+   191  8.5194e-04  1.6505e-04  6.6743e-04  0:00:41  809
+   192  8.3216e-04  1.6129e-04  6.5227e-04  0:00:41  808
+   193  8.1283e-04  1.5761e-04  6.3746e-04  0:00:42  807
+   194  7.9354e-04  1.5402e-04  6.2297e-04  0:00:41  806
+   195  7.7451e-04  1.5051e-04  6.0882e-04  0:00:41  805
+   196  7.5624e-04  1.4708e-04  5.9498e-04  0:00:41  804
+   197  7.3851e-04  1.4373e-04  5.8146e-04  0:00:41  803
+   198  7.2107e-04  1.4046e-04  5.6824e-04  0:00:40  802
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   199  7.0415e-04  1.3726e-04  5.5533e-04  0:00:39  801
+   200  6.8773e-04  1.3413e-04  5.4271e-04  0:00:39  800
+   201  6.7177e-04  1.3108e-04  5.3037e-04  0:00:37  799
+   202  6.5622e-04  1.2809e-04  5.1832e-04  0:00:36  798
+   203  6.4079e-04  1.2517e-04  5.0649e-04  0:00:36  797
+   204  6.2578e-04  1.2232e-04  4.9502e-04  0:00:35  796
+   205  6.1152e-04  1.1953e-04  4.8378e-04  0:00:34  795
+   206  5.9755e-04  1.1681e-04  4.7278e-04  0:00:34  794
+   207  5.8109e-04  1.1416e-04  4.6203e-04  0:00:32  793
+   208  5.6658e-04  1.1155e-04  4.5153e-04  0:00:30  792
+   209  5.5364e-04  1.0901e-04  4.4127e-04  0:00:29  791
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   210  5.4196e-04  1.0653e-04  4.3124e-04  0:00:28  790
+   211  5.3050e-04  1.0411e-04  4.2144e-04  0:00:26  789
+   212  5.1906e-04  1.0174e-04  4.1186e-04  0:00:25  788
+   213  5.0767e-04  9.9420e-05  4.0249e-04  0:00:24  787
+   214  4.9640e-04  9.7156e-05  3.9334e-04  0:00:23  786
+   215  4.8528e-04  9.4944e-05  3.8440e-04  0:00:23  785
+   216  4.7433e-04  9.2783e-05  3.7567e-04  0:00:22  784
+   217  4.6358e-04  9.0670e-05  3.6713e-04  0:00:21  783
+   218  4.5303e-04  8.8606e-05  3.5878e-04  0:00:20  782
+   219  4.4270e-04  8.6589e-05  3.5063e-04  0:00:21  781
+   220  4.3258e-04  8.4618e-05  3.4266e-04  0:00:21  780
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   221  4.2268e-04  8.2692e-05  3.3487e-04  0:00:20  779
+   222  4.1301e-04  8.0810e-05  3.2725e-04  0:00:20  778
+   223  4.0355e-04  7.8970e-05  3.1982e-04  0:00:21  777
+   224  3.9431e-04  7.7173e-05  3.1255e-04  0:00:20  776
+   225  3.8528e-04  7.5417e-05  3.0544e-04  0:00:21  775
+   226  3.7733e-04  7.3692e-05  2.9861e-04  0:00:21  774
+   227  3.6860e-04  7.2021e-05  2.9178e-04  0:00:21  773
+   228  3.6001e-04  7.0387e-05  2.8510e-04  0:00:21  772
+   229  3.5172e-04  6.8787e-05  2.7861e-04  0:00:21  771
+   230  3.4313e-04  6.7221e-05  2.7227e-04  0:00:21  770
+   231  3.3395e-04  6.5691e-05  2.6609e-04  0:00:21  769
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   232  3.2526e-04  6.4196e-05  2.6004e-04  0:00:20  768
+   233  3.1707e-04  6.2735e-05  2.5413e-04  0:00:20  767
+   234  3.0928e-04  6.1307e-05  2.4835e-04  0:00:21  766
+   235  3.0183e-04  5.9912e-05  2.4271e-04  0:00:20  765
+   236  2.9465e-04  5.8548e-05  2.3719e-04  0:00:20  764
+   237  2.8773e-04  5.7216e-05  2.3180e-04  0:00:20  763
+   238  2.8102e-04  5.5914e-05  2.2653e-04  0:00:19  762
+   239  2.7450e-04  5.4641e-05  2.2138e-04  0:00:20  761
+   240  2.6817e-04  5.3398e-05  2.1635e-04  0:00:20  760
+   241  2.6200e-04  5.2182e-05  2.1143e-04  0:00:20  759
+   242  2.5598e-04  5.0995e-05  2.0662e-04  0:00:20  758
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   243  2.5011e-04  4.9834e-05  2.0193e-04  0:00:20  757
+   244  2.4439e-04  4.8701e-05  1.9734e-04  0:00:20  756
+   245  2.3880e-04  4.7592e-05  1.9285e-04  0:00:20  755
+   246  2.3334e-04  4.6510e-05  1.8847e-04  0:00:20  754
+   247  2.2802e-04  4.5451e-05  1.8418e-04  0:00:20  753
+   248  2.2283e-04  4.4417e-05  1.8000e-04  0:01:12  752
+   249  2.1780e-04  4.3407e-05  1.7591e-04  0:01:02  751
+   250  2.1291e-04  4.2419e-05  1.7191e-04  0:00:54  750
+   251  2.0810e-04  4.1454e-05  1.6800e-04  0:00:47  749
+   252  2.0338e-04  4.0511e-05  1.6418e-04  0:00:43  748
+   253  1.9876e-04  3.9590e-05  1.6045e-04  0:00:39  747
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   254  1.9424e-04  3.8689e-05  1.5681e-04  0:00:36  746
+   255  1.8982e-04  3.7809e-05  1.5324e-04  0:00:33  745
+   256  1.8550e-04  3.6949e-05  1.4976e-04  0:00:30  744
+   257  1.8128e-04  3.6109e-05  1.4635e-04  0:00:27  743
+   258  1.7715e-04  3.5288e-05  1.4303e-04  0:00:26  742
+   259  1.7312e-04  3.4485e-05  1.3978e-04  0:00:51  741
+   260  1.6917e-04  3.3701e-05  1.3660e-04  0:00:45  740
+   261  1.6532e-04  3.2935e-05  1.3350e-04  0:00:41  739
+   262  1.6156e-04  3.2186e-05  1.3046e-04  0:00:37  738
+   263  1.5787e-04  3.1454e-05  1.2750e-04  0:00:33  737
+   264  1.5427e-04  3.0738e-05  1.2460e-04  0:00:30  736
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   265  1.5076e-04  3.0039e-05  1.2177e-04  0:00:29  735
+   266  1.4732e-04  2.9356e-05  1.1900e-04  0:00:27  734
+   267  1.4397e-04  2.8689e-05  1.1629e-04  0:00:26  733
+   268  1.4069e-04  2.8036e-05  1.1365e-04  0:00:25  732
+   269  1.3748e-04  2.7399e-05  1.1107e-04  0:00:24  731
+   270  1.3435e-04  2.6776e-05  1.0854e-04  0:00:23  730
+   271  1.3130e-04  2.6167e-05  1.0608e-04  0:00:23  729
+   272  1.2831e-04  2.5572e-05  1.0367e-04  0:00:22  728
+   273  1.2539e-04  2.4991e-05  1.0131e-04  0:00:43  727
+   274  1.2253e-04  2.4422e-05  9.9006e-05  0:00:38  726
+   275  1.1974e-04  2.3867e-05  9.6756e-05  0:00:34  725
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   276  1.1702e-04  2.3325e-05  9.4557e-05  0:00:31  724
+   277  1.1436e-04  2.2794e-05  9.2408e-05  0:00:28  723
+   278  1.1175e-04  2.2276e-05  9.0308e-05  0:00:27  722
+   279  1.0921e-04  2.1770e-05  8.8256e-05  0:00:25  721
+   280  1.0672e-04  2.1275e-05  8.6250e-05  0:00:24  720
+   281  1.0430e-04  2.0791e-05  8.4290e-05  0:00:24  719
+   282  1.0192e-04  2.0319e-05  8.2374e-05  0:00:23  718
+   283  9.9604e-05  1.9857e-05  8.0502e-05  0:00:21  717
+   284  9.7338e-05  1.9405e-05  7.8673e-05  0:00:22  716
+   285  9.5124e-05  1.8964e-05  7.6885e-05  0:00:21  715
+   286  9.2960e-05  1.8533e-05  7.5137e-05  0:00:20  714
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   287  9.0845e-05  1.8112e-05  7.3430e-05  0:00:20  713
+   288  8.8778e-05  1.7700e-05  7.1761e-05  0:00:20  712
+   289  8.6759e-05  1.7298e-05  7.0130e-05  0:00:20  711
+   290  8.4785e-05  1.6905e-05  6.8537e-05  0:00:20  710
+   291  8.2857e-05  1.6520e-05  6.6979e-05  0:00:19  709
+   292  8.0972e-05  1.6145e-05  6.5457e-05  0:00:20  708
+   293  7.9131e-05  1.5778e-05  6.3970e-05  0:00:20  707
+   294  7.7331e-05  1.5419e-05  6.2516e-05  0:00:19  706
+   295  7.5572e-05  1.5069e-05  6.1095e-05  0:00:19  705
+   296  7.3853e-05  1.4726e-05  5.9707e-05  0:00:18  704
+   297  7.2174e-05  1.4392e-05  5.8350e-05  0:00:18  703
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   298  7.0532e-05  1.4064e-05  5.7024e-05  0:00:18  702
+   299  6.8928e-05  1.3745e-05  5.5728e-05  0:00:18  701
+   300  6.7361e-05  1.3432e-05  5.4462e-05  0:00:18  700
+   301  6.5829e-05  1.3127e-05  5.3225e-05  0:00:18  699
+   302  6.4332e-05  1.2829e-05  5.2015e-05  0:00:19  698
+   303  6.2869e-05  1.2537e-05  5.0833e-05  0:00:19  697
+   304  6.1440e-05  1.2252e-05  4.9678e-05  0:00:19  696
+   305  6.0042e-05  1.1974e-05  4.8549e-05  0:00:19  695
+   306  5.8677e-05  1.1702e-05  4.7446e-05  0:00:18  694
+   307  5.7343e-05  1.1436e-05  4.6368e-05  0:00:19  693
+   308  5.6039e-05  1.1176e-05  4.5314e-05  0:00:18  692
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   309  5.4765e-05  1.0922e-05  4.4285e-05  0:00:19  691
+   310  5.3520e-05  1.0674e-05  4.3278e-05  0:00:19  690
+   311  5.2303e-05  1.0431e-05  4.2295e-05  0:00:19  689
+   312  5.1114e-05  1.0194e-05  4.1334e-05  0:00:19  688
+   313  4.9952e-05  9.9623e-06  4.0395e-05  0:00:19  687
+   314  4.8816e-05  9.7359e-06  3.9477e-05  0:00:19  686
+   315  4.7706e-05  9.5147e-06  3.8580e-05  0:00:19  685
+   316  4.6622e-05  9.2984e-06  3.7703e-05  0:00:18  684
+   317  4.5562e-05  9.0871e-06  3.6847e-05  0:00:18  683
+   318  4.4526e-05  8.8806e-06  3.6009e-05  0:00:18  682
+   319  4.3514e-05  8.6788e-06  3.5191e-05  0:00:18  681
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   320  4.2059e-05  8.4816e-06  3.4391e-05  0:00:18  680
+   321  4.0525e-05  8.2898e-06  3.3611e-05  0:00:18  679
+   322  3.9675e-05  8.1029e-06  3.2848e-05  0:00:18  678
+   323  3.8987e-05  7.9199e-06  3.2101e-05  0:00:18  677
+   324  3.8353e-05  7.7409e-06  3.1372e-05  0:00:18  676
+   325  3.7699e-05  7.5657e-06  3.0659e-05  0:00:18  675
+   326  3.7012e-05  7.3943e-06  2.9962e-05  0:00:18  674
+   327  3.6294e-05  7.2267e-06  2.9282e-05  0:00:18  673
+   328  3.5559e-05  7.0629e-06  2.8616e-05  0:00:18  672
+   329  3.4821e-05  6.9027e-06  2.7966e-05  0:00:18  671
+   330  3.4079e-05  6.7461e-06  2.7331e-05  0:00:18  670
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   331  3.3340e-05  6.5931e-06  2.6710e-05  0:00:18  669
+   332  3.2608e-05  6.4435e-06  2.6104e-05  0:00:17  668
+   333  3.1885e-05  6.2973e-06  2.5511e-05  0:00:18  667
+   334  3.1173e-05  6.1544e-06  2.4931e-05  0:00:18  666
+   335  3.0474e-05  6.0147e-06  2.4365e-05  0:00:18  665
+   336  2.9788e-05  5.8782e-06  2.3812e-05  0:00:18  664
+   337  2.9116e-05  5.7448e-06  2.3271e-05  0:00:18  663
+   338  2.8458e-05  5.6144e-06  2.2743e-05  0:00:18  662
+   339  2.7813e-05  5.4870e-06  2.2226e-05  0:00:17  661
+   340  2.7183e-05  5.3624e-06  2.1722e-05  0:00:17  660
+   341  2.6567e-05  5.2407e-06  2.1229e-05  0:00:17  659
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   342  2.5964e-05  5.1217e-06  2.0747e-05  0:00:17  658
+   343  2.5374e-05  5.0055e-06  2.0276e-05  0:00:18  657
+   344  2.4798e-05  4.8919e-06  1.9815e-05  0:00:17  656
+   345  2.4235e-05  4.7808e-06  1.9365e-05  0:00:17  655
+   346  2.3685e-05  4.6723e-06  1.8926e-05  0:00:18  654
+   347  2.3147e-05  4.5662e-06  1.8496e-05  0:00:17  653
+   348  2.2621e-05  4.4626e-06  1.8076e-05  0:00:17  652
+   349  2.2107e-05  4.3613e-06  1.7666e-05  0:00:17  651
+   350  2.1605e-05  4.2623e-06  1.7265e-05  0:00:17  650
+   351  2.1114e-05  4.1655e-06  1.6873e-05  0:00:18  649
+   352  2.0635e-05  4.0710e-06  1.6490e-05  0:00:18  648
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   353  2.0166e-05  3.9786e-06  1.6116e-05  0:00:19  647
+   354  1.9708e-05  3.8882e-06  1.5750e-05  0:00:19  646
+   355  1.9260e-05  3.8000e-06  1.5392e-05  0:00:19  645
+   356  1.8823e-05  3.7137e-06  1.5043e-05  0:00:19  644
+   357  1.8395e-05  3.6294e-06  1.4702e-05  0:00:18  643
+   358  1.7978e-05  3.5470e-06  1.4368e-05  0:00:18  642
+   359  1.7569e-05  3.4665e-06  1.4042e-05  0:00:18  641
+   360  1.7170e-05  3.3878e-06  1.3723e-05  0:00:18  640
+   361  1.6780e-05  3.3109e-06  1.3412e-05  0:00:17  639
+   362  1.6399e-05  3.2358e-06  1.3107e-05  0:00:17  638
+   363  1.6027e-05  3.1623e-06  1.2810e-05  0:00:17  637
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   364  1.5663e-05  3.0906e-06  1.2519e-05  0:00:17  636
+   365  1.5307e-05  3.0204e-06  1.2235e-05  0:01:00  635
+   366  1.4959e-05  2.9518e-06  1.1957e-05  0:00:51  634
+   367  1.4620e-05  2.8848e-06  1.1686e-05  0:00:45  633
+   368  1.4288e-05  2.8194e-06  1.1420e-05  0:00:39  632
+   369  1.3963e-05  2.7554e-06  1.1161e-05  0:00:34  631
+   370  1.3646e-05  2.6928e-06  1.0908e-05  0:00:30  630
+   371  1.3336e-05  2.6317e-06  1.0660e-05  0:00:28  629
+   372  1.3033e-05  2.5720e-06  1.0418e-05  0:00:26  628
+   373  1.2737e-05  2.5136e-06  1.0182e-05  0:00:23  627
+   374  1.2448e-05  2.4565e-06  9.9509e-06  0:00:22  626
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   375  1.2165e-05  2.4008e-06  9.7250e-06  0:00:21  625
+   376  1.1889e-05  2.3463e-06  9.5043e-06  0:00:20  624
+   377  1.1619e-05  2.2930e-06  9.2886e-06  0:00:20  623
+   378  1.1355e-05  2.2410e-06  9.0778e-06  0:00:21  622
+   379  1.1098e-05  2.1901e-06  8.8718e-06  0:00:21  621
+   380  1.0846e-05  2.1404e-06  8.6704e-06  0:00:22  620
+   381  1.0599e-05  2.0918e-06  8.4736e-06  0:00:22  619
+   382  1.0359e-05  2.0443e-06  8.2813e-06  0:00:21  618
+   383  1.0123e-05  1.9979e-06  8.0934e-06  0:00:21  617
+   384  9.8936e-06  1.9526e-06  7.9097e-06  0:00:23  616
+   385  9.6690e-06  1.9083e-06  7.7302e-06  0:00:22  615
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   386  9.4495e-06  1.8650e-06  7.5547e-06  0:00:21  614
+   387  9.2349e-06  1.8226e-06  7.3833e-06  0:00:21  613
+   388  9.0253e-06  1.7813e-06  7.2157e-06  0:00:20  612
+   389  8.8204e-06  1.7408e-06  7.0520e-06  0:00:20  611
+   390  8.6201e-06  1.7013e-06  6.8919e-06  0:00:20  610
+   391  8.4244e-06  1.6627e-06  6.7355e-06  0:00:20  609
+   392  8.2331e-06  1.6250e-06  6.5827e-06  0:00:20  608
+   393  8.0459e-06  1.5881e-06  6.4333e-06  0:00:20  607
+   394  7.8630e-06  1.5520e-06  6.2873e-06  0:00:20  606
+   395  7.6844e-06  1.5168e-06  6.1446e-06  0:00:19  605
+   396  7.5098e-06  1.4824e-06  6.0051e-06  0:00:19  604
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   397  7.3392e-06  1.4487e-06  5.8688e-06  0:00:19  603
+   398  7.1725e-06  1.4159e-06  5.7356e-06  0:00:20  602
+   399  7.0097e-06  1.3837e-06  5.6055e-06  0:00:19  601
+   400  6.8505e-06  1.3523e-06  5.4783e-06  0:00:19  600
+   401  6.6950e-06  1.3216e-06  5.3539e-06  0:00:19  599
+   402  6.5430e-06  1.2916e-06  5.2324e-06  0:00:20  598
+   403  6.3944e-06  1.2623e-06  5.1137e-06  0:00:19  597
+   404  6.2492e-06  1.2337e-06  4.9976e-06  0:00:19  596
+   405  6.1074e-06  1.2057e-06  4.8842e-06  0:00:19  595
+   406  5.9687e-06  1.1783e-06  4.7733e-06  0:00:19  594
+   407  5.8332e-06  1.1516e-06  4.6650e-06  0:00:19  593
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   408  5.7008e-06  1.1254e-06  4.5591e-06  0:00:19  592
+   409  5.5714e-06  1.0999e-06  4.4557e-06  0:00:19  591
+   410  5.4449e-06  1.0749e-06  4.3545e-06  0:00:19  590
+   411  5.3213e-06  1.0505e-06  4.2557e-06  0:00:19  589
+   412  5.2005e-06  1.0267e-06  4.1591e-06  0:00:18  588
+   413  5.0825e-06  1.0034e-06  4.0647e-06  0:00:18  587
+   414  4.9671e-06  9.8061e-07  3.9725e-06  0:00:18  586
+   415  4.8543e-06  9.5835e-07  3.8823e-06  0:00:18  585
+   416  4.7442e-06  9.3660e-07  3.7942e-06  0:00:18  584
+   417  4.6365e-06  9.1534e-07  3.7081e-06  0:00:18  583
+   418  4.5312e-06  8.9457e-07  3.6239e-06  0:00:18  582
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   419  4.4284e-06  8.7427e-07  3.5417e-06  0:00:17  581
+   420  4.3278e-06  8.5442e-07  3.4613e-06  0:00:17  580
+   421  4.2296e-06  8.3503e-07  3.3828e-06  0:00:17  579
+   422  4.1336e-06  8.1608e-07  3.3060e-06  0:00:16  578
+   423  4.0398e-06  7.9756e-07  3.2310e-06  0:00:16  577
+   424  3.9481e-06  7.7946e-07  3.1576e-06  0:00:15  576
+   425  3.8584e-06  7.6177e-07  3.0860e-06  0:00:16  575
+   426  3.7709e-06  7.4448e-07  3.0159e-06  0:00:16  574
+   427  3.6853e-06  7.2758e-07  2.9475e-06  0:00:16  573
+   428  3.6016e-06  7.1107e-07  2.8806e-06  0:00:59  572
+   429  3.5199e-06  6.9493e-07  2.8152e-06  0:00:51  571
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   430  3.4400e-06  6.7916e-07  2.7513e-06  0:00:44  570
+   431  3.3619e-06  6.6374e-07  2.6889e-06  0:00:38  569
+   432  3.2856e-06  6.4868e-07  2.6279e-06  0:00:33  568
+   433  3.2110e-06  6.3396e-07  2.5682e-06  0:00:30  567
+   434  3.1381e-06  6.1957e-07  2.5099e-06  0:00:26  566
+   435  3.0669e-06  6.0551e-07  2.4530e-06  0:00:25  565
+   436  2.9973e-06  5.9177e-07  2.3973e-06  0:00:22  564
+   437  2.9292e-06  5.7834e-07  2.3429e-06  0:00:21  563
+   438  2.8628e-06  5.6521e-07  2.2897e-06  0:00:20  562
+   439  2.7978e-06  5.5238e-07  2.2378e-06  0:00:19  561
+   440  2.7343e-06  5.3985e-07  2.1870e-06  0:00:18  560
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   441  2.6722e-06  5.2759e-07  2.1373e-06  0:00:17  559
+   442  2.6116e-06  5.1562e-07  2.0888e-06  0:00:17  558
+   443  2.5523e-06  5.0392e-07  2.0414e-06  0:00:17  557
+   444  2.4944e-06  4.9248e-07  1.9951e-06  0:00:17  556
+   445  2.4377e-06  4.8130e-07  1.9498e-06  0:00:17  555
+   446  2.3824e-06  4.7038e-07  1.9056e-06  0:00:17  554
+   447  2.3283e-06  4.5971e-07  1.8623e-06  0:00:16  553
+   448  2.2755e-06  4.4927e-07  1.8200e-06  0:00:15  552
+   449  2.2238e-06  4.3908e-07  1.7787e-06  0:00:15  551
+   450  2.1734e-06  4.2911e-07  1.7384e-06  0:00:15  550
+   451  2.1240e-06  4.1937e-07  1.6989e-06  0:00:14  549
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   452  2.0758e-06  4.0985e-07  1.6604e-06  0:00:15  548
+   453  2.0287e-06  4.0055e-07  1.6227e-06  0:00:15  547
+   454  1.9827e-06  3.9146e-07  1.5859e-06  0:00:15  546
+   455  1.9377e-06  3.8258e-07  1.5499e-06  0:00:15  545
+   456  1.8937e-06  3.7389e-07  1.5147e-06  0:00:14  544
+   457  1.8507e-06  3.6541e-07  1.4803e-06  0:00:14  543
+   458  1.8087e-06  3.5712e-07  1.4467e-06  0:00:14  542
+   459  1.7676e-06  3.4901e-07  1.4139e-06  0:00:14  541
+   460  1.7275e-06  3.4109e-07  1.3818e-06  0:00:14  540
+   461  1.6883e-06  3.3335e-07  1.3504e-06  0:00:14  539
+   462  1.6500e-06  3.2578e-07  1.3198e-06  0:00:14  538
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   463  1.6126e-06  3.1839e-07  1.2898e-06  0:00:14  537
+   464  1.5760e-06  3.1116e-07  1.2606e-06  0:00:14  536
+   465  1.5402e-06  3.0410e-07  1.2320e-06  0:00:14  535
+   466  1.5052e-06  2.9720e-07  1.2040e-06  0:00:14  534
+   467  1.4711e-06  2.9046e-07  1.1767e-06  0:00:15  533
+   468  1.4377e-06  2.8386e-07  1.1500e-06  0:00:14  532
+   469  1.4050e-06  2.7742e-07  1.1239e-06  0:00:15  531
+   470  1.3732e-06  2.7113e-07  1.0984e-06  0:00:15  530
+   471  1.3420e-06  2.6497e-07  1.0734e-06  0:00:14  529
+   472  1.3115e-06  2.5896e-07  1.0491e-06  0:00:15  528
+   473  1.2818e-06  2.5308e-07  1.0253e-06  0:00:14  527
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   474  1.2527e-06  2.4734e-07  1.0020e-06  0:00:14  526
+   475  1.2242e-06  2.4172e-07  9.7925e-07  0:00:14  525
+   476  1.1965e-06  2.3624e-07  9.5703e-07  0:00:14  524
+   477  1.1693e-06  2.3088e-07  9.3531e-07  0:00:14  523
+   478  1.1428e-06  2.2564e-07  9.1408e-07  0:00:14  522
+   479  1.1168e-06  2.2052e-07  8.9334e-07  0:00:14  521
+   480  1.0915e-06  2.1551e-07  8.7306e-07  0:00:14  520
+   481  1.0667e-06  2.1062e-07  8.5325e-07  0:00:50  519
+   482  1.0425e-06  2.0584e-07  8.3388e-07  0:00:43  518
+   483  1.0188e-06  2.0117e-07  8.1496e-07  0:00:37  517
+   484  9.9571e-07  1.9660e-07  7.9646e-07  0:00:32  516
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   485  9.7312e-07  1.9214e-07  7.7839e-07  0:00:29  515
+   486  9.5103e-07  1.8778e-07  7.6072e-07  0:00:26  514
+   487  9.2945e-07  1.8352e-07  7.4346e-07  0:00:23  513
+   488  9.0835e-07  1.7935e-07  7.2658e-07  0:00:21  512
+   489  8.8774e-07  1.7528e-07  7.1009e-07  0:00:19  511
+   490  8.6759e-07  1.7131e-07  6.9398e-07  0:00:18  510
+   491  8.4790e-07  1.6742e-07  6.7823e-07  0:00:18  509
+   492  8.2865e-07  1.6362e-07  6.6284e-07  0:00:17  508
+   493  8.0985e-07  1.5990e-07  6.4779e-07  0:00:17  507
+   494  7.9147e-07  1.5628e-07  6.3309e-07  0:00:16  506
+   495  7.7350e-07  1.5273e-07  6.1872e-07  0:00:16  505
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   496  7.5595e-07  1.4926e-07  6.0468e-07  0:00:16  504
+   497  7.3879e-07  1.4588e-07  5.9096e-07  0:00:15  503
+   498  7.2202e-07  1.4256e-07  5.7755e-07  0:00:15  502
+   499  7.0564e-07  1.3933e-07  5.6444e-07  0:00:16  501
+   500  6.8962e-07  1.3617e-07  5.5163e-07  0:00:15  500
+   501  6.7397e-07  1.3308e-07  5.3911e-07  0:00:16  499
+   502  6.5867e-07  1.3006e-07  5.2687e-07  0:00:16  498
+   503  6.4373e-07  1.2710e-07  5.1492e-07  0:00:16  497
+   504  6.2912e-07  1.2422e-07  5.0323e-07  0:00:16  496
+   505  6.1484e-07  1.2140e-07  4.9181e-07  0:00:16  495
+   506  6.0089e-07  1.1865e-07  4.8065e-07  0:00:15  494
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   507  5.8725e-07  1.1595e-07  4.6974e-07  0:00:15  493
+   508  5.7392e-07  1.1332e-07  4.5908e-07  0:00:14  492
+   509  5.6089e-07  1.1075e-07  4.4866e-07  0:00:14  491
+   510  5.4817e-07  1.0824e-07  4.3848e-07  0:00:14  490
+   511  5.3572e-07  1.0578e-07  4.2853e-07  0:00:14  489
+   512  5.2357e-07  1.0338e-07  4.1880e-07  0:00:14  488
+   513  5.1169e-07  1.0103e-07  4.0930e-07  0:00:14  487
+   514  5.0008e-07  9.8740e-08  4.0001e-07  0:00:14  486
+   515  4.8873e-07  9.6499e-08  3.9093e-07  0:00:14  485
+   516  4.7763e-07  9.4309e-08  3.8206e-07  0:00:14  484
+   517  4.6679e-07  9.2169e-08  3.7339e-07  0:00:14  483
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   518  4.5620e-07  9.0077e-08  3.6491e-07  0:00:13  482
+   519  4.4585e-07  8.8033e-08  3.5663e-07  0:00:13  481
+   520  4.3573e-07  8.6035e-08  3.4854e-07  0:00:13  480
+   521  4.2584e-07  8.4082e-08  3.4063e-07  0:00:13  479
+   522  4.1617e-07  8.2174e-08  3.3290e-07  0:00:13  478
+   523  4.0673e-07  8.0309e-08  3.2534e-07  0:00:13  477
+   524  3.9750e-07  7.8486e-08  3.1796e-07  0:00:13  476
+   525  3.8848e-07  7.6705e-08  3.1074e-07  0:00:13  475
+   526  3.7966e-07  7.4964e-08  3.0369e-07  0:00:13  474
+   527  3.7104e-07  7.3263e-08  2.9680e-07  0:00:13  473
+   528  3.6262e-07  7.1600e-08  2.9006e-07  0:00:13  472
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   529  3.5440e-07  6.9976e-08  2.8348e-07  0:00:13  471
+   530  3.4636e-07  6.8388e-08  2.7705e-07  0:00:13  470
+   531  3.3849e-07  6.6835e-08  2.7076e-07  0:00:13  469
+   532  3.3081e-07  6.5319e-08  2.6461e-07  0:00:13  468
+   533  3.2330e-07  6.3836e-08  2.5861e-07  0:00:13  467
+   534  3.1596e-07  6.2387e-08  2.5274e-07  0:00:13  466
+   535  3.0879e-07  6.0971e-08  2.4700e-07  0:00:13  465
+   536  3.0179e-07  5.9588e-08  2.4140e-07  0:00:13  464
+   537  2.9494e-07  5.8235e-08  2.3592e-07  0:00:13  463
+   538  2.8824e-07  5.6914e-08  2.3056e-07  0:00:13  462
+   539  2.8160e-07  5.5625e-08  2.2532e-07  0:00:12  461
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   540  2.7523e-07  5.4361e-08  2.2022e-07  0:00:12  460
+   541  2.6900e-07  5.3126e-08  2.1522e-07  0:00:13  459
+   542  2.6289e-07  5.1920e-08  2.1034e-07  0:00:13  458
+   543  2.5692e-07  5.0742e-08  2.0556e-07  0:00:12  457
+   544  2.5109e-07  4.9591e-08  2.0090e-07  0:00:12  456
+   545  2.4522e-07  4.8469e-08  1.9632e-07  0:00:12  455
+   546  2.3966e-07  4.7367e-08  1.9188e-07  0:00:12  454
+   547  2.4419e-07  4.6335e-08  1.8733e-07  0:00:12  453
+   548  2.2606e-07  4.5218e-08  1.8335e-07  0:00:12  452
+   549  2.3184e-07  4.4233e-08  1.7900e-07  0:00:12  451
+   550  2.2558e-07  4.3227e-08  1.7493e-07  0:00:13  450
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   551  2.1925e-07  4.2231e-08  1.7102e-07  0:00:13  449
+   552  2.1395e-07  4.1264e-08  1.6717e-07  0:00:13  448
+   553  2.0910e-07  4.0325e-08  1.6339e-07  0:00:13  447
+   554  2.0439e-07  3.9410e-08  1.5968e-07  0:00:12  446
+   555  1.9976e-07  3.8517e-08  1.5605e-07  0:00:13  445
+   556  1.9523e-07  3.7644e-08  1.5251e-07  0:00:13  444
+   557  1.9079e-07  3.6790e-08  1.4905e-07  0:00:13  443
+   558  1.8646e-07  3.5955e-08  1.4567e-07  0:00:13  442
+   559  1.8222e-07  3.5138e-08  1.4236e-07  0:00:12  441
+   560  1.7809e-07  3.4341e-08  1.3913e-07  0:00:12  440
+   561  1.7404e-07  3.3562e-08  1.3597e-07  0:00:12  439
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   562  1.7009e-07  3.2800e-08  1.3289e-07  0:00:12  438
+   563  1.6623e-07  3.2056e-08  1.2987e-07  0:00:12  437
+   564  1.6246e-07  3.1328e-08  1.2693e-07  0:00:12  436
+   565  1.5877e-07  3.0617e-08  1.2405e-07  0:00:12  435
+   566  1.5517e-07  2.9923e-08  1.2123e-07  0:00:12  434
+   567  1.5165e-07  2.9243e-08  1.1848e-07  0:00:12  433
+   568  1.4821e-07  2.8580e-08  1.1579e-07  0:00:12  432
+   569  1.4484e-07  2.7931e-08  1.1316e-07  0:00:12  431
+   570  1.4156e-07  2.7297e-08  1.1060e-07  0:00:12  430
+   571  1.3837e-07  2.6679e-08  1.0809e-07  0:00:12  429
+   572  1.3524e-07  2.6073e-08  1.0563e-07  0:00:12  428
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   573  1.3216e-07  2.5481e-08  1.0324e-07  0:00:12  427
+   574  1.2916e-07  2.4903e-08  1.0089e-07  0:00:12  426
+   575  1.2622e-07  2.4338e-08  9.8605e-08  0:00:12  425
+   576  1.2336e-07  2.3785e-08  9.6368e-08  0:00:12  424
+   577  1.2056e-07  2.3246e-08  9.4181e-08  0:00:12  423
+   578  1.1783e-07  2.2718e-08  9.2044e-08  0:00:12  422
+   579  1.1515e-07  2.2203e-08  8.9955e-08  0:00:12  421
+   580  1.1253e-07  2.1701e-08  8.7908e-08  0:00:12  420
+   581  1.0999e-07  2.1208e-08  8.5917e-08  0:00:11  419
+   582  1.0750e-07  2.0726e-08  8.3970e-08  0:00:11  418
+   583  1.0505e-07  2.0255e-08  8.2066e-08  0:00:11  417
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   584  1.0266e-07  1.9795e-08  8.0203e-08  0:00:11  416
+   585  1.0034e-07  1.9349e-08  7.8374e-08  0:00:11  415
+   586  9.8049e-08  1.8909e-08  7.6600e-08  0:00:11  414
+   587  9.5829e-08  1.8479e-08  7.4866e-08  0:00:11  413
+   588  9.2310e-08  1.8054e-08  7.3192e-08  0:00:11  412
+   589  9.3673e-08  1.7659e-08  7.1467e-08  0:00:11  411
+   590  8.7884e-08  1.7243e-08  6.9906e-08  0:00:11  410
+   591  8.9201e-08  1.6864e-08  6.8267e-08  0:00:12  409
+   592  8.3865e-08  1.6468e-08  6.6776e-08  0:00:12  408
+   593  8.5185e-08  1.6107e-08  6.5207e-08  0:00:12  407
+   594  8.0104e-08  1.5729e-08  6.3780e-08  0:00:12  406
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   595  8.1374e-08  1.5384e-08  6.2281e-08  0:00:12  405
+   596  7.6512e-08  1.5023e-08  6.0918e-08  0:00:39  404
+   597  7.7720e-08  1.4694e-08  5.9486e-08  0:00:33  403
+   598  7.3083e-08  1.4349e-08  5.8185e-08  0:00:29  402
+   599  7.4232e-08  1.4035e-08  5.6818e-08  0:00:25  401
+   600  6.9802e-08  1.3705e-08  5.5575e-08  0:00:22  400
+   601  7.0899e-08  1.3405e-08  5.4269e-08  0:00:20  399
+   602  6.6669e-08  1.3090e-08  5.3081e-08  0:00:18  398
+   603  6.7717e-08  1.2803e-08  5.1834e-08  0:00:17  397
+   604  6.3677e-08  1.2503e-08  5.0699e-08  0:00:16  396
+   605  6.4679e-08  1.2229e-08  4.9508e-08  0:00:15  395
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   606  6.0820e-08  1.1942e-08  4.8425e-08  0:00:14  394
+   607  6.1777e-08  1.1680e-08  4.7287e-08  0:00:13  393
+   608  5.8090e-08  1.1406e-08  4.6252e-08  0:00:13  392
+   609  5.9004e-08  1.1156e-08  4.5165e-08  0:00:13  391
+   610  5.5484e-08  1.0894e-08  4.4177e-08  0:00:12  390
+   611  5.6357e-08  1.0655e-08  4.3139e-08  0:00:12  389
+   612  5.2994e-08  1.0406e-08  4.2195e-08  0:00:11  388
+   613  5.1990e-08  1.0170e-08  4.1239e-08  0:00:11  387
+   614  5.1018e-08  9.9414e-09  4.0294e-08  0:00:11  386
+   615  4.9911e-08  9.7175e-09  3.9373e-08  0:00:11  385
+   616  4.8775e-08  9.4975e-09  3.8477e-08  0:00:11  384
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   617  4.7660e-08  9.2819e-09  3.7605e-08  0:00:11  383
+   618  4.6575e-08  9.0710e-09  3.6752e-08  0:00:11  382
+   619  4.5517e-08  8.8651e-09  3.5918e-08  0:00:11  381
+   620  4.4484e-08  8.6639e-09  3.5103e-08  0:00:11  380
+   621  4.3475e-08  8.4673e-09  3.4307e-08  0:00:11  379
+   622  4.2488e-08  8.2752e-09  3.3528e-08  0:00:11  378
+   623  4.1524e-08  8.0874e-09  3.2767e-08  0:00:11  377
+   624  4.0582e-08  7.9039e-09  3.2024e-08  0:00:11  376
+   625  3.9717e-08  7.7250e-09  3.1296e-08  0:00:11  375
+   626  3.8818e-08  7.5496e-09  3.0586e-08  0:00:10  374
+   627  3.7929e-08  7.3781e-09  2.9893e-08  0:00:10  373
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   628  3.7062e-08  7.2105e-09  2.9214e-08  0:00:11  372
+   629  3.6218e-08  7.0469e-09  2.8551e-08  0:00:10  371
+   630  3.5499e-08  6.8876e-09  2.7901e-08  0:00:10  370
+   631  3.4684e-08  6.7311e-09  2.7269e-08  0:00:10  369
+   632  3.3883e-08  6.5781e-09  2.6651e-08  0:00:10  368
+   633  3.3108e-08  6.4287e-09  2.6047e-08  0:00:10  367
+   634  3.2790e-08  6.2841e-09  2.5450e-08  0:00:10  366
+   635  3.2004e-08  6.1412e-09  2.4873e-08  0:00:10  365
+   636  3.1207e-08  6.0011e-09  2.4311e-08  0:00:10  364
+   637  3.0471e-08  5.8645e-09  2.3761e-08  0:00:10  363
+   638  2.9776e-08  5.7312e-09  2.3222e-08  0:00:10  362
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   639  2.9103e-08  5.6012e-09  2.2695e-08  0:00:10  361
+   640  2.8445e-08  5.4742e-09  2.2180e-08  0:00:10  360
+   641  2.7800e-08  5.3500e-09  2.1676e-08  0:00:10  359
+   642  2.7170e-08  5.2286e-09  2.1184e-08  0:00:10  358
+   643  2.6554e-08  5.1100e-09  2.0704e-08  0:00:10  357
+   644  2.5951e-08  4.9940e-09  2.0234e-08  0:00:10  356
+   645  2.5362e-08  4.8807e-09  1.9775e-08  0:00:10  355
+   646  2.4786e-08  4.7699e-09  1.9326e-08  0:00:10  354
+   647  2.4224e-08  4.6617e-09  1.8887e-08  0:00:10  353
+   648  2.3674e-08  4.5559e-09  1.8459e-08  0:00:10  352
+   649  2.3137e-08  4.4525e-09  1.8040e-08  0:00:10  351
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   650  2.2612e-08  4.3515e-09  1.7631e-08  0:00:10  350
+   651  2.2099e-08  4.2527e-09  1.7231e-08  0:00:10  349
+   652  2.1597e-08  4.1562e-09  1.6840e-08  0:00:10  348
+   653  2.1107e-08  4.0619e-09  1.6457e-08  0:00:10  347
+   654  2.0628e-08  3.9697e-09  1.6084e-08  0:00:10  346
+   655  2.0160e-08  3.8796e-09  1.5719e-08  0:00:09  345
+   656  1.9703e-08  3.7916e-09  1.5362e-08  0:00:09  344
+   657  1.9256e-08  3.7056e-09  1.5014e-08  0:00:09  343
+   658  1.8819e-08  3.6215e-09  1.4673e-08  0:00:10  342
+   659  1.8392e-08  3.5393e-09  1.4340e-08  0:00:10  341
+   660  1.7974e-08  3.4590e-09  1.4015e-08  0:00:10  340
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   661  1.7566e-08  3.3805e-09  1.3697e-08  0:00:09  339
+   662  1.7168e-08  3.3038e-09  1.3386e-08  0:00:10  338
+   663  1.6778e-08  3.2288e-09  1.3082e-08  0:00:10  337
+   664  1.6397e-08  3.1555e-09  1.2785e-08  0:00:09  336
+   665  1.6025e-08  3.0839e-09  1.2495e-08  0:00:09  335
+   666  1.5662e-08  3.0140e-09  1.2212e-08  0:00:09  334
+   667  1.5306e-08  2.9456e-09  1.1934e-08  0:00:18  333
+   668  1.4959e-08  2.8787e-09  1.1664e-08  0:00:17  332
+   669  1.4620e-08  2.8134e-09  1.1399e-08  0:00:15  331
+   670  1.4288e-08  2.7496e-09  1.1140e-08  0:00:14  330
+   671  1.3964e-08  2.6872e-09  1.0888e-08  0:00:13  329
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   672  1.3647e-08  2.6262e-09  1.0640e-08  0:00:12  328
+   673  1.3337e-08  2.5666e-09  1.0399e-08  0:00:11  327
+   674  1.3034e-08  2.5083e-09  1.0163e-08  0:00:11  326
+   675  1.2739e-08  2.4514e-09  9.9324e-09  0:00:10  325
+   676  1.2450e-08  2.3958e-09  9.7070e-09  0:00:10  324
+   677  1.2167e-08  2.3414e-09  9.4868e-09  0:00:09  323
+   678  1.1891e-08  2.2883e-09  9.2715e-09  0:00:09  322
+   679  1.1621e-08  2.2364e-09  9.0611e-09  0:00:09  321
+   680  1.1358e-08  2.1856e-09  8.8555e-09  0:00:09  320
+   681  1.1100e-08  2.1360e-09  8.6545e-09  0:00:09  319
+   682  1.0848e-08  2.0876e-09  8.4581e-09  0:00:09  318
+
+  iter  continuity  x-velocity  y-velocity     time/iter
+   683  1.0602e-08  2.0402e-09  8.2662e-09  0:00:09  317
+   684  1.0361e-08  1.9939e-09  8.0786e-09  0:00:09  316
+   685  1.0126e-08  1.9487e-09  7.8953e-09  0:00:08  315
+   686  9.8963e-09  1.9044e-09  7.7162e-09  0:00:08  314
+!  686 solution is converged
+
+Calculation complete.
+(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Plots)*PushButton1(XY Plot)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Plots)*PushButton1(XY Plot)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuXY Plot*New...")
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*PushButton4(New Surface)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuNewSurface*Line/Rake...")
+(cx-gui-do cx-set-text-entry "Line/Rake Surface*Table1*TextEntry1(New Surface Name)" "vertical-mid-cavity")
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '( 2))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-set-real-entry-list "Solution XY Plot*Table1*Table2*ButtonBox1(Plot Direction)*RealEntry1(X)" '( 0))
+(cx-gui-do cx-set-real-entry-list "Solution XY Plot*Table1*Table2*ButtonBox1(Plot Direction)*RealEntry2(Y)" '( 1))
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Graphics)*PushButton2(Contours)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuContours*New...")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList2" '( 1))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList2")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+Creating zone surface for fff_surface zone
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Plots)*PushButton1(XY Plot)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuXY Plot*New...")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '( 3))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '())
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*PushButton4(New Surface)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuNewSurface*Line/Rake...")
+(cx-gui-do cx-set-text-entry "Line/Rake Surface*Table1*TextEntry1(New Surface Name)" "actual-vertical-mid-cavity")
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry1(x0)" '( 0.25))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry4(x1)" '( 0.25))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry5(y1)" '( 0.5))
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton1(OK)")
+
+Error: Surface creation failed!
+
+Error Object: #f
+(cx-gui-do cx-activate-item "Error*OK")
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '( 3))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '())
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Plots)*PushButton1(XY Plot)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuXY Plot*New...")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '( 3))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton5(Axes)")
+(cx-gui-do cx-activate-item "Axes - Solution XY Plot*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Surface)*PushButton1(Create)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Surface)*PushButton2(Manage)")
+(cx-gui-do cx-set-list-selections "Surfaces*Table1*List1(Surfaces)" '( 3))
+(cx-gui-do cx-activate-item "Surfaces*Table1*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Surfaces*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Results|Surfaces|vertical-mid-cavity"))
+(cx-gui-do cx-list-tree-right-click "NavigationPane*Frame2*Table1*List_Tree2" )
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuTree-vertical-mid-cavity*Edit...")
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry1(x0)" '( 0.25))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry4(x1)" '( 0.25))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry5(y1)" '( 0.5))
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton1(OK)")
+
+Error: Surface creation failed!
+
+Error Object: #f
+(cx-gui-do cx-activate-item "Error*OK")
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry1(x0)" '( 0.025))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry4(x1)" '( 0.025))
+(cx-gui-do cx-set-real-entry-list "Line/Rake Surface*Table1*Frame5(End Points)*Table1*RealEntry5(y1)" '( 0.05))
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Line/Rake Surface*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Plots)*PushButton1(XY Plot)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuXY Plot*New...")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)" '( 3))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Frame3*List1(Surfaces)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-real-entry-list "Solution XY Plot*Table1*Table2*ButtonBox1(Plot Direction)*RealEntry1(X)" '( 0))
+(cx-gui-do cx-set-real-entry-list "Solution XY Plot*Table1*Table2*ButtonBox1(Plot Direction)*RealEntry2(Y)" '( 1))
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Table1*DropDownList1(Y Axis Function)" '( 2))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Table1*DropDownList1(Y Axis Function)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Table1*DropDownList2" '( 1))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Table1*DropDownList2")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-set-list-selections "Solution XY Plot*Table1*Table3*Table1*DropDownList2" '( 2))
+(cx-gui-do cx-activate-item "Solution XY Plot*Table1*Table3*Table1*DropDownList2")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Solution XY Plot*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Graphics)*PushButton2(Contours)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuContours*New...")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Frame2*List2(Surfaces)" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Frame2*List2(Surfaces)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Graphics)*PushButton2(Contours)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuContours*New...")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList2" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList2")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList2" '( 1))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList2")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame6(Results)*Table1*Table3(Graphics)*PushButton2(Contours)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuContours*New...")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList1(Contours of)")
+(cx-gui-do cx-set-list-selections "Contours*Table1*Frame3*Table1*DropDownList2" '( 2))
+(cx-gui-do cx-activate-item "Contours*Table1*Frame3*Table1*DropDownList2")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "Contours*PanelButtons*PushButton2(Cancel)")
+(cx-gui-do cx-activate-item "MenuBar*WriteSubMenu*Case & Data...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "D:/jerem/CFD Project FIles/Re_100/grid_33x33.cas") "Legacy Compressed Case/Data Files (*.cas.gz *.dat.gz )")
+Writing "| gzip -2cfv > D:/jerem/CFD Project FIles/Re_100/grid_33x33.cas.gz"...
+Writing temporary file C:\\Users\\jerem\\AppData\\Local\\Temp\\flntgz-266482 ...
+    1024 quadrilateral cells, zone 20, binary.
+    1984 2D interior faces, zone 21, binary.
+      96 2D wall faces, zone  4, binary.
+      32 2D wall faces, zone  5, binary.
+    1089 nodes, binary.
+    1089 node flags, binary.
+Done.
+
+Writing "| gzip -2cfv > D:/jerem/CFD Project FIles/Re_100/grid_33x33.dat.gz"...
+Writing temporary file C:\\Users\\jerem\\AppData\\Local\\Temp\\flntgz-266483 ...
+Done.
+
+/exit y
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Auto-Transcript Stop Time:  16:54:02, 09 Dec 2026 Eastern Standard Time 
+Total Transcript Time: 30 Minute 13 Second.

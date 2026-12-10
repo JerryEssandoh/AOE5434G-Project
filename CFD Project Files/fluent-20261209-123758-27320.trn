@@ -1,0 +1,61 @@
+Auto-Transcript Start Time:  12:37:58, 09 Dec 2026 Eastern Standard Time 
+Current Directory: "D:\jerem\CFD Project FIles"
+
+              Welcome to ANSYS Fluent 2026 R1
+
+              Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Feb  2 2026 16:27:16 EST  Build Id: 10262  
+ 
+Connected License Server List:	<Non FlexNet Publisher License Server (FNPLS)>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "LAPTOP-AAN4B67O" (win64).
+Host waiting for connection from Node 0 at 127.0.0.1:65000 
+
+Node 0 connecting to the Host ... connection established.
+
+-----------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    CPU Model Name                   
+-----------------------------------------------------------------------------------
+n0    LAPTOP-AAN4B67O  1/12  Windows-x64  32500  Intel(R) Core(TM) i7-10750H      
+host  LAPTOP-AAN4B67O        Windows-x64  31356  Intel(R) Core(TM) i7-10750H      
+
+MPI Option Selected: intel
+-----------------------------------------------------------------------------------
+
+Cleanup script file is D:\\jerem\\CFD Project FIles\\cleanup-fluent-LAPTOP-AAN4B67O-31356.bat
+Multicore SMT processors detected. Processor affinity set!
+
+Graphics driver currently in use: dx11
+
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+> (cx-gui-do cx-activate-item "Key Behavioral Changes*PanelButtons*PushButton1(OK)")
+(cx-use-window-id 51)
+(cx-use-window-id 51)
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton1(Scale)")
+(cx-gui-do cx-set-list-selections "Scale Mesh*Table1*Table2(Scaling)*DropDownList2(Mesh Was Created In)" '( 1))
+(cx-gui-do cx-activate-item "Scale Mesh*Table1*Table2(Scaling)*DropDownList2(Mesh Was Created In)")
+(cx-gui-do cx-activate-item "Scale Mesh*PanelButtons*PushButton1(Close)")
+/exit y
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Auto-Transcript Stop Time:  12:40:45, 09 Dec 2026 Eastern Standard Time 
+Total Transcript Time: 2 Minute 47 Second.

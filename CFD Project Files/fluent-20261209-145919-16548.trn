@@ -1,0 +1,100 @@
+Auto-Transcript Start Time:  14:59:19, 09 Dec 2026 Eastern Standard Time 
+Current Directory: "D:\jerem\CFD Project FIles"
+
+              Welcome to ANSYS Fluent 2026 R1
+
+              Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Feb  2 2026 16:27:16 EST  Build Id: 10262  
+ 
+Connected License Server List:	<Non FlexNet Publisher License Server (FNPLS)>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "LAPTOP-AAN4B67O" (win64).
+Host waiting for connection from Node 0 at 127.0.0.1:63282 
+
+Node 0 connecting to the Host ... connection established.
+
+-----------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    CPU Model Name                   
+-----------------------------------------------------------------------------------
+n0    LAPTOP-AAN4B67O  1/12  Windows-x64  1480   Intel(R) Core(TM) i7-10750H      
+host  LAPTOP-AAN4B67O        Windows-x64  34948  Intel(R) Core(TM) i7-10750H      
+
+MPI Option Selected: intel
+-----------------------------------------------------------------------------------
+
+Cleanup script file is D:\\jerem\\CFD Project FIles\\cleanup-fluent-LAPTOP-AAN4B67O-34948.bat
+Multicore SMT processors detected. Processor affinity set!
+
+Graphics driver currently in use: dx11
+
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+
+> (cx-gui-do cx-activate-item "Key Behavioral Changes*PanelButtons*PushButton1(OK)")
+(cx-gui-do cx-activate-item "MenuBar*ReadSubMenu*Mesh...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "FLUENT.cavity.81x81.grid.cas") "All Files (*)")
+Reading "D:/jerem/CFD Project FIles/FLUENT.cavity.81x81.grid.cas"...
+Buffering for file scan...
+
+    6561 nodes.
+    6400 quadrilateral cells, zone  2.
+   12640 2D interior faces, zone  3.
+     240 2D wall faces, zone  4.
+      80 2D wall faces, zone  5.
+
+Building...
+     mesh
+     materials,
+     interface,
+     domains,
+     zones,
+	bndcond_23-5
+	wall-4
+	interior-3
+	fluid
+     parallel,
+The automatic selection for flux type has changed to Rhie-Chow: momentum based.
+
+Done.
+(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton1(Scale)")
+(cx-gui-do cx-activate-item "Scale Mesh*PanelButtons*PushButton1(Close)")
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton3(Check)")
+
+ Domain Extents:
+   x-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+   y-coordinate: min (m) = 0.000000e+00, max (m) = 5.000000e-02
+ Volume statistics:
+   minimum volume (m3): 3.906250e-07
+   maximum volume (m3): 3.906250e-07
+     total volume (m3): 2.500000e-03
+ Face area statistics:
+   minimum face area (m2): 6.250000e-04
+   maximum face area (m2): 6.250000e-04
+ Checking mesh................................
+ Done.
+(cx-gui-do cx-activate-item "General*Table1*ButtonBox1(Mesh)*PushButton2(Display)")
+(cx-gui-do cx-activate-item "Mesh Display*PanelButtons*PushButton2(Cancel)")
+/exit y
+(cx-gui-do cx-activate-item "Question*OK")
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Auto-Transcript Stop Time:  15:00:59, 09 Dec 2026 Eastern Standard Time 
+Total Transcript Time: 1 Minute 40 Second.
